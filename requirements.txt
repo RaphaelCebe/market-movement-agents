@@ -1,0 +1,12 @@
+numpy==2.5.3
+pandas==3.0.5
+pydantic==2.13.5
+python-dotenv==1.2.3
+langchain-core==1.9.0
+langchain-google-genai==4.5.4
+langgraph==1.2.25
+langsmith==0.16.7
+pytest==9.1.1
+streamlit==1.68.0
+matplotlib==3.11.2
+ipykernel==7.4.0

@@ -1,0 +1,52 @@
+{
+  "mode": "live",
+  "model": "gemini-3.1-flash-lite",
+  "split": "dev",
+  "n_cases": 30,
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "per_category_accuracy": {
+    "dq_decimal_shift": 1.0,
+    "dq_duplicate": 1.0,
+    "dq_fat_finger": 1.0,
+    "dq_missing": 1.0,
+    "dq_split_unadjusted": 1.0,
+    "dq_stale": 1.0,
+    "issuer": 1.0,
+    "issuer_subtle": 1.0,
+    "keyword_trap": 1.0,
+    "market": 1.0,
+    "misleading_news": 1.0,
+    "mixed_market_issuer": 1.0,
+    "sector": 1.0,
+    "sf_news_outage": 1.0,
+    "sf_sector_index_outage": 1.0,
+    "unexplained": 1.0
+  },
+  "confusion": {
+    "data_quality->data_quality": 6,
+    "issuer->issuer": 8,
+    "market->market": 4,
+    "sector->sector": 5,
+    "unexplained->unexplained": 7
+  },
+  "flagged_by_detection": 1.0,
+  "grounding_pass_rate": 1.0,
+  "llm_draft_accepted_rate": 0.8,
+  "degraded_reported_rate": 1.0,
+  "first_draft_pass_rate": 0.5416666666666666,
+  "rejection_reasons": {
+    "numbers not found in any tool result": 10,
+    "'issuer' is not supported by any cited evidence (supports='issuer' required)": 2,
+    "'issuer' requires a relevant in-window issuer news item": 2
+  },
+  "llm_calls_from_cache": 14,
+  "false_cause_rate": 0.0,
+  "latency_ms_median": 6168.799999999999,
+  "latency_ms_p95": 11106.5,
+  "llm_calls_total": 49,
+  "input_tokens_total": 69052,
+  "output_tokens_total": 7122,
+  "cost_usd_total": 0.027946,
+  "wall_time_s": 183.8
+}

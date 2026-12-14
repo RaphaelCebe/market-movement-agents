@@ -1,0 +1,500 @@
+[
+  {
+    "event_id": "issuer-1",
+    "category": "issuer",
+    "dates": [
+      "2025-08-28"
+    ],
+    "tickers": [
+      "MAIS"
+    ]
+  },
+  {
+    "event_id": "sector-1",
+    "category": "sector",
+    "dates": [
+      "2025-09-04"
+    ],
+    "tickers": [
+      "QBIT",
+      "NIMB",
+      "LUMX",
+      "PIXL"
+    ]
+  },
+  {
+    "event_id": "issuer-2",
+    "category": "issuer",
+    "dates": [
+      "2025-09-11"
+    ],
+    "tickers": [
+      "MAIS"
+    ]
+  },
+  {
+    "event_id": "misleading_news-1",
+    "category": "misleading_news",
+    "dates": [
+      "2025-09-18"
+    ],
+    "tickers": [
+      "QBIT"
+    ]
+  },
+  {
+    "event_id": "issuer_subtle-1",
+    "category": "issuer_subtle",
+    "dates": [
+      "2025-09-25"
+    ],
+    "tickers": [
+      "VNTR"
+    ]
+  },
+  {
+    "event_id": "market-1",
+    "category": "market",
+    "dates": [
+      "2025-10-02"
+    ],
+    "tickers": [
+      "*"
+    ]
+  },
+  {
+    "event_id": "issuer_subtle-2",
+    "category": "issuer_subtle",
+    "dates": [
+      "2025-10-09"
+    ],
+    "tickers": [
+      "BRSK"
+    ]
+  },
+  {
+    "event_id": "sf_sector_index_outage-1",
+    "category": "sf_sector_index_outage",
+    "dates": [
+      "2025-10-16"
+    ],
+    "tickers": [
+      "QBIT",
+      "NIMB",
+      "LUMX",
+      "PIXL"
+    ]
+  },
+  {
+    "event_id": "dq_duplicate-1",
+    "category": "dq_duplicate",
+    "dates": [
+      "2025-10-23"
+    ],
+    "tickers": [
+      "VNTR"
+    ]
+  },
+  {
+    "event_id": "dq_fat_finger-1",
+    "category": "dq_fat_finger",
+    "dates": [
+      "2025-10-30",
+      "2025-10-31"
+    ],
+    "tickers": [
+      "MRDC"
+    ]
+  },
+  {
+    "event_id": "dq_split_unadjusted-1",
+    "category": "dq_split_unadjusted",
+    "dates": [
+      "2025-11-06"
+    ],
+    "tickers": [
+      "MAIS"
+    ]
+  },
+  {
+    "event_id": "issuer-3",
+    "category": "issuer",
+    "dates": [
+      "2025-11-13"
+    ],
+    "tickers": [
+      "ARDB"
+    ]
+  },
+  {
+    "event_id": "sf_news_outage-1",
+    "category": "sf_news_outage",
+    "dates": [
+      "2025-11-20"
+    ],
+    "tickers": [
+      "CURA"
+    ]
+  },
+  {
+    "event_id": "misleading_news-2",
+    "category": "misleading_news",
+    "dates": [
+      "2025-11-27"
+    ],
+    "tickers": [
+      "MEDV"
+    ]
+  },
+  {
+    "event_id": "dq_decimal_shift-1",
+    "category": "dq_decimal_shift",
+    "dates": [
+      "2025-12-11",
+      "2025-12-12"
+    ],
+    "tickers": [
+      "BRSK"
+    ]
+  },
+  {
+    "event_id": "unexplained-1",
+    "category": "unexplained",
+    "dates": [
+      "2025-12-18"
+    ],
+    "tickers": [
+      "CURA"
+    ]
+  },
+  {
+    "event_id": "market-2",
+    "category": "market",
+    "dates": [
+      "2025-12-25"
+    ],
+    "tickers": [
+      "*"
+    ]
+  },
+  {
+    "event_id": "unexplained-2",
+    "category": "unexplained",
+    "dates": [
+      "2026-01-01"
+    ],
+    "tickers": [
+      "ARDB"
+    ]
+  },
+  {
+    "event_id": "issuer-4",
+    "category": "issuer",
+    "dates": [
+      "2026-01-08"
+    ],
+    "tickers": [
+      "ARDB"
+    ]
+  },
+  {
+    "event_id": "sf_news_outage-2",
+    "category": "sf_news_outage",
+    "dates": [
+      "2026-01-15"
+    ],
+    "tickers": [
+      "CLDF"
+    ]
+  },
+  {
+    "event_id": "mixed_market_issuer-1",
+    "category": "mixed_market_issuer",
+    "dates": [
+      "2026-01-22"
+    ],
+    "tickers": [
+      "*"
+    ]
+  },
+  {
+    "event_id": "market-3",
+    "category": "market",
+    "dates": [
+      "2026-01-29"
+    ],
+    "tickers": [
+      "*"
+    ]
+  },
+  {
+    "event_id": "misleading_news-3",
+    "category": "misleading_news",
+    "dates": [
+      "2026-02-05"
+    ],
+    "tickers": [
+      "VNTR"
+    ]
+  },
+  {
+    "event_id": "issuer-5",
+    "category": "issuer",
+    "dates": [
+      "2026-02-12"
+    ],
+    "tickers": [
+      "NIMB"
+    ]
+  },
+  {
+    "event_id": "issuer-6",
+    "category": "issuer",
+    "dates": [
+      "2026-02-19"
+    ],
+    "tickers": [
+      "BRSK"
+    ]
+  },
+  {
+    "event_id": "issuer-7",
+    "category": "issuer",
+    "dates": [
+      "2026-02-26"
+    ],
+    "tickers": [
+      "CLDF"
+    ]
+  },
+  {
+    "event_id": "keyword_trap-1",
+    "category": "keyword_trap",
+    "dates": [
+      "2026-03-05"
+    ],
+    "tickers": [
+      "QBIT"
+    ]
+  },
+  {
+    "event_id": "sector-2",
+    "category": "sector",
+    "dates": [
+      "2026-03-12"
+    ],
+    "tickers": [
+      "CURA",
+      "MEDV",
+      "GENO",
+      "VITL"
+    ]
+  },
+  {
+    "event_id": "dq_missing-1",
+    "category": "dq_missing",
+    "dates": [
+      "2026-03-19",
+      "2026-03-20"
+    ],
+    "tickers": [
+      "CLDF"
+    ]
+  },
+  {
+    "event_id": "sector-3",
+    "category": "sector",
+    "dates": [
+      "2026-03-26"
+    ],
+    "tickers": [
+      "MAIS",
+      "TRVL",
+      "BRSK",
+      "OKRA"
+    ]
+  },
+  {
+    "event_id": "dq_missing-2",
+    "category": "dq_missing",
+    "dates": [
+      "2026-04-09",
+      "2026-04-10"
+    ],
+    "tickers": [
+      "BORP"
+    ]
+  },
+  {
+    "event_id": "unexplained-3",
+    "category": "unexplained",
+    "dates": [
+      "2026-04-16"
+    ],
+    "tickers": [
+      "CLDF"
+    ]
+  },
+  {
+    "event_id": "sector-4",
+    "category": "sector",
+    "dates": [
+      "2026-04-23"
+    ],
+    "tickers": [
+      "CURA",
+      "MEDV",
+      "GENO",
+      "VITL"
+    ]
+  },
+  {
+    "event_id": "dq_decimal_shift-2",
+    "category": "dq_decimal_shift",
+    "dates": [
+      "2026-04-30",
+      "2026-05-01"
+    ],
+    "tickers": [
+      "CLDF"
+    ]
+  },
+  {
+    "event_id": "issuer-8",
+    "category": "issuer",
+    "dates": [
+      "2026-05-07"
+    ],
+    "tickers": [
+      "MRDC"
+    ]
+  },
+  {
+    "event_id": "issuer-9",
+    "category": "issuer",
+    "dates": [
+      "2026-05-14"
+    ],
+    "tickers": [
+      "QBIT"
+    ]
+  },
+  {
+    "event_id": "issuer_subtle-3",
+    "category": "issuer_subtle",
+    "dates": [
+      "2026-05-21"
+    ],
+    "tickers": [
+      "QBIT"
+    ]
+  },
+  {
+    "event_id": "issuer-10",
+    "category": "issuer",
+    "dates": [
+      "2026-05-28"
+    ],
+    "tickers": [
+      "TRVL"
+    ]
+  },
+  {
+    "event_id": "sector-5",
+    "category": "sector",
+    "dates": [
+      "2026-06-04"
+    ],
+    "tickers": [
+      "HELN",
+      "BORP",
+      "VNTR",
+      "KSTG"
+    ]
+  },
+  {
+    "event_id": "keyword_trap-2",
+    "category": "keyword_trap",
+    "dates": [
+      "2026-06-11"
+    ],
+    "tickers": [
+      "GENO"
+    ]
+  },
+  {
+    "event_id": "market-4",
+    "category": "market",
+    "dates": [
+      "2026-06-18"
+    ],
+    "tickers": [
+      "*"
+    ]
+  },
+  {
+    "event_id": "keyword_trap-3",
+    "category": "keyword_trap",
+    "dates": [
+      "2026-06-25"
+    ],
+    "tickers": [
+      "LUMX"
+    ]
+  },
+  {
+    "event_id": "keyword_trap-4",
+    "category": "keyword_trap",
+    "dates": [
+      "2026-07-02"
+    ],
+    "tickers": [
+      "MRDC"
+    ]
+  },
+  {
+    "event_id": "dq_fat_finger-2",
+    "category": "dq_fat_finger",
+    "dates": [
+      "2026-07-09",
+      "2026-07-10"
+    ],
+    "tickers": [
+      "HELN"
+    ]
+  },
+  {
+    "event_id": "issuer_subtle-4",
+    "category": "issuer_subtle",
+    "dates": [
+      "2026-07-16"
+    ],
+    "tickers": [
+      "MAIS"
+    ]
+  },
+  {
+    "event_id": "mixed_market_issuer-2",
+    "category": "mixed_market_issuer",
+    "dates": [
+      "2026-07-23"
+    ],
+    "tickers": [
+      "*"
+    ]
+  },
+  {
+    "event_id": "dq_stale-1",
+    "category": "dq_stale",
+    "dates": [
+      "2026-07-31",
+      "2026-08-03",
+      "2026-08-04",
+      "2026-08-05",
+      "2026-08-06"
+    ],
+    "tickers": [
+      "MEDV"
+    ]
+  }
+]

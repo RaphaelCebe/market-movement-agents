@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Market Movement Investigation Agents — Report</title>
+<style>
+  @page { size: A4; margin: 17mm 17mm 16mm 17mm; }
+  :root { --ink:#1b2230; --mute:#5b6577; --line:#d9dee8; --accent:#3b5bdb; --soft:#f3f5fa; }
+  body { font-family: "DejaVu Sans", "Helvetica", Arial, sans-serif; font-size: 9.6pt; line-height: 1.42; color: var(--ink); margin: 0; }
+  h1 { font-size: 19pt; margin: 0 0 2mm; letter-spacing: -0.2px; }
+  h2 { font-size: 12.2pt; margin: 6mm 0 2mm; color: var(--accent); border-bottom: 1px solid var(--line); padding-bottom: 1mm; break-after: avoid; }
+  h3 { font-size: 10.2pt; margin: 3.5mm 0 1mm; break-after: avoid; }
+  p { margin: 0 0 2mm; text-align: justify; }
+  ul, ol { margin: 0 0 2mm; padding-left: 5mm; }
+  li { margin: 0 0 0.8mm; }
+  code { font-family: "DejaVu Sans Mono", monospace; font-size: 8.4pt; background: var(--soft); padding: 0 2px; border-radius: 2px; }
+  table { border-collapse: collapse; width: 100%; margin: 1.5mm 0 3mm; font-size: 8.6pt; break-inside: avoid; }
+  th, td { border-bottom: 1px solid var(--line); padding: 1.1mm 1.6mm; text-align: left; vertical-align: top; }
+  th { background: var(--soft); font-weight: 600; }
+  td.n, th.n { text-align: right; white-space: nowrap; }
+  .sub { color: var(--mute); font-size: 9.4pt; margin-bottom: 4mm; }
+  .meta { display: flex; gap: 6mm; font-size: 8.6pt; color: var(--mute); margin-bottom: 4mm; flex-wrap: wrap; }
+  .abstract { background: var(--soft); border-left: 3px solid var(--accent); padding: 2.5mm 3.5mm; margin: 0 0 3mm; }
+  .abstract p { margin: 0; }
+  figure { margin: 2mm 0 3mm; break-inside: avoid; text-align: center; }
+  figure img { max-width: 100%; border: 1px solid var(--line); border-radius: 2px; }
+  figcaption { font-size: 8.2pt; color: var(--mute); margin-top: 1mm; text-align: center; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+  .box { border: 1px solid var(--line); border-radius: 3px; padding: 2mm 3mm; break-inside: avoid; }
+  .box h3 { margin-top: 0; }
+  .pb { break-before: page; }
+  .k { font-weight: 600; }
+  svg text { font-family: "DejaVu Sans", Arial, sans-serif; }
+</style>
+</head>
+<body>
+
+<h1>Market Movement Investigation Agents</h1>
+<div class="sub">A multi-agent system that explains unusual moves in a fictional equity portfolio, with quantitative detection, evidence-grounded LLM explanations and a controlled evaluation harness.</div>
+<div class="meta"><span>Raphaël Cebe — ESILV, M2 Data &amp; AI</span><span>GenAI course, Project 4</span><span>December 2026</span><span>Individual project</span></div>
+
+<div class="abstract"><p>Every morning a risk or portfolio team asks the same questions: <i>why did this stock fall 8 % yesterday? Was it the market, the sector, company news, or a bad price?</i> This project answers them automatically. A statistical layer (no LLM) flags abnormal moves; a LangGraph workflow checks data quality, runs market, sector and issuer agents in parallel, and asks Gemini to write an explanation that a deterministic <b>grounding check</b> must accept before it is published. On a held-out test set of 24 annotated cases, the harness reaches <b>100 % accuracy with no false cause</b>, against 87.5 % (one false cause) for a rule-based baseline, for about <b>$0.0007 and 8.5 s per investigation</b>. During development, the guardrail caught two real hallucinations that happened while a data source was down.</p></div>
+
+<h2>1. Problem and scope</h2>
+<p>The statement asks for a system that (i) detects anomalies with quantitative methods, independently of the language model; (ii) checks data quality and routes each case to market, sector or issuer analysis; (iii) compares plausible explanations using timestamped evidence and keeps the uncertainty when nothing is supported; (iv) guarantees that every number in the commentary comes from a visible tool result, with human review of the report. Trading is out of scope.</p>
+<p>The key design principle is a strict <b>separation between detection and explanation</b>. The LLM never decides <i>whether</i> a move is unusual and never touches raw prices: it only reads evidence produced by tools and writes an explanation, which is then verified. A wrong but convincing explanation is the worst outcome for a portfolio manager, so the main business metric is the <b>false cause rate</b> (a specific but wrong cause), not only accuracy.</p>
+
+<h2>2. Data: a fixed, synthetic snapshot with known ground truth</h2>
+<p>The statement warns that "access to suitable data is a project risk". Real market data with labelled causes does not exist publicly, and real news is under licence. I therefore built a <b>synthetic but structured</b> market, generated with a fixed seed (42) so that every run is reproducible.</p>
+<ul>
+  <li><b>Universe.</b> 20 fictional issuers in 5 sectors (Energy, Banks, Technology, Healthcare, Consumer), 15 of them held in the portfolio, 420 business days.</li>
+  <li><b>Two-factor model.</b> Sector return = β<sub>s</sub>·market + sector factor; stock return = β<sub>i</sub>·sector return + idiosyncratic noise. A market shock therefore moves everything, a sector shock moves four stocks, an issuer event moves one.</li>
+  <li><b>Injected events and faults.</b> Market, sector and issuer shocks with timestamped news; six data-quality faults (decimal shift, fat finger, stale price, missing price, unadjusted 2:1 split, contradictory duplicate); source outages (newswire, sector index) stored as HTTP-503-like statuses.</li>
+  <li><b>Traps.</b> Old news already priced in, news published after the close (look-ahead), subtle issuer news without obvious keywords (an auditor refusing to sign, a lost patent case), and <i>keyword traps</i>: irrelevant news full of strong words ("CEO cuts the ribbon", "raises funds for charity").</li>
+</ul>
+<p>Everything the agents can see is stored in one SQLite file, <code>data/snapshot.db</code> (tables: sectors, issuers, <b>positions</b>, prices from two vendors, index levels, corporate actions, news with publication timestamps, source status). The <b>ground truth is kept outside the database</b> (<code>data/eval/cases.json</code>), so agents cannot read the answer. Replaying any day gives exactly the same inputs.</p>
+
+<h2>3. Architecture</h2>
+<figure>
+<svg viewBox="0 0 680 478" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6577"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c92a2a"/></marker>
+  </defs>
+  <style>
+    .bx{fill:#fff;stroke:#9aa5b8;stroke-width:1}
+    .nl{fill:#eef1fb;stroke:#9aa5b8}
+    .llm{fill:#e7ecff;stroke:#3b5bdb;stroke-width:1.3}
+    .rule{fill:#f4f5f7;stroke:#9aa5b8}
+    .guard{fill:#fff4e6;stroke:#e8590c;stroke-width:1.3}
+    .t{font-size:10.5px;fill:#1b2230;text-anchor:middle}
+    .s{font-size:8.6px;fill:#5b6577;text-anchor:middle}
+    .l{font-size:8.6px;fill:#5b6577}
+    .ln{stroke:#5b6577;stroke-width:1.1;fill:none;marker-end:url(#a)}
+    .rd{stroke:#c92a2a;stroke-width:1.1;fill:none;marker-end:url(#r);stroke-dasharray:4 2}
+  </style>
+
+  <!-- top row -->
+  <rect class="nl" x="8" y="6" width="196" height="54" rx="5"/>
+  <text class="t" x="106" y="26">Fixed snapshot (SQLite)</text>
+  <text class="s" x="106" y="40">positions · 2 price vendors · indices</text>
+  <text class="s" x="106" y="52">news (timestamped) · splits · outages</text>
+  <rect class="nl" x="242" y="6" width="196" height="54" rx="5"/>
+  <text class="t" x="340" y="26">Quantitative detection</text>
+  <text class="s" x="340" y="40">120-day OLS on market + sector factors</text>
+  <text class="s" x="340" y="52">robust z ≥ 3 and |r| ≥ 2 % · no LLM</text>
+  <rect class="nl" x="476" y="6" width="196" height="54" rx="5"/>
+  <text class="t" x="574" y="26">Anomaly queue</text>
+  <text class="s" x="574" y="40">largest |P&amp;L impact| first</text>
+  <text class="s" x="574" y="52">max 12 investigations per day</text>
+  <path class="ln" d="M204,33 H240"/><path class="ln" d="M438,33 H474"/>
+  <path class="ln" d="M574,60 V78 H340 V96"/>
+
+  <!-- LangGraph container -->
+  <rect x="8" y="84" width="664" height="292" rx="7" fill="#fbfcfe" stroke="#3b5bdb" stroke-dasharray="5 3"/>
+  <text class="l" x="18" y="98" style="fill:#3b5bdb;font-weight:600">LangGraph investigation graph — shared TypedDict state with reducers (evidence, trace, usage)</text>
+
+  <rect class="rule" x="270" y="104" width="140" height="36" rx="5"/>
+  <text class="t" x="340" y="120">quality_gate</text><text class="s" x="340" y="132">price_quality · vendor_quotes</text>
+
+  <rect class="rule" x="22" y="170" width="156" height="40" rx="5"/>
+  <text class="t" x="100" y="187">data_quality_agent</text><text class="s" x="100" y="200">rules only, no LLM</text>
+  <rect class="bx" x="204" y="170" width="118" height="40" rx="5"/>
+  <text class="t" x="263" y="187">market_agent</text><text class="s" x="263" y="200">index, macro news</text>
+  <rect class="bx" x="334" y="170" width="118" height="40" rx="5"/>
+  <text class="t" x="393" y="187">sector_agent</text><text class="s" x="393" y="200">index → peers fallback</text>
+  <rect class="bx" x="460" y="170" width="160" height="40" rx="5"/>
+  <text class="t" x="540" y="187">issuer_agent</text><text class="s" x="540" y="200">if |z_abn| ≥ 2 · LLM news check</text>
+
+  <path class="ln" d="M300,140 L120,168"/><text class="l" x="150" y="150">bad price</text>
+  <path class="ln" d="M326,140 L270,168"/><path class="ln" d="M354,140 L390,168"/><path class="ln" d="M380,140 L530,168"/>
+  <text class="l" x="452" y="150">price OK → parallel fan-out</text>
+
+  <rect class="llm" x="270" y="236" width="140" height="36" rx="5"/>
+  <text class="t" x="340" y="252">synthesize</text><text class="s" x="340" y="264">Gemini, structured output</text>
+  <path class="ln" d="M263,210 L318,234"/><path class="ln" d="M393,210 L360,234"/><path class="ln" d="M539,210 L404,240"/>
+
+  <rect class="guard" x="270" y="300" width="140" height="36" rx="5"/>
+  <text class="t" x="340" y="316">validate</text><text class="s" x="340" y="328">grounding check (rules)</text>
+  <path class="ln" d="M340,272 V298"/>
+
+  <rect class="rule" x="22" y="300" width="156" height="36" rx="5"/>
+  <text class="t" x="100" y="316">finalize</text><text class="s" x="100" y="328">status: pending review</text>
+  <path class="ln" d="M100,210 V298"/>
+  <path class="ln" d="M270,318 H180"/><text class="l" x="200" y="312">pass</text>
+
+  <path class="rd" d="M410,312 C470,312 470,254 412,254"/><text class="l" x="468" y="282" style="fill:#c92a2a">fail → retry once with the problems</text>
+  <rect class="rule" x="500" y="300" width="150" height="36" rx="5"/>
+  <text class="t" x="575" y="316">fallback_rules</text><text class="s" x="575" y="328">2nd failure or LLM error</text>
+  <path class="rd" d="M410,326 H498"/>
+  <path class="ln" d="M575,336 V360 H100 V338"/>
+
+  <!-- bottom -->
+  <rect class="bx" x="8" y="396" width="212" height="48" rx="5"/>
+  <text class="t" x="114" y="415">Daily report + human review</text><text class="s" x="114" y="429">Markdown/JSON · Streamlit approve/edit</text>
+  <rect class="bx" x="234" y="396" width="212" height="48" rx="5"/>
+  <text class="t" x="340" y="415">Traces</text><text class="s" x="340" y="429">JSON per investigation · LangSmith</text>
+  <rect class="bx" x="460" y="396" width="212" height="48" rx="5"/>
+  <text class="t" x="566" y="415">LLM client</text><text class="s" x="566" y="429">live / replay cache / off · tokens, $, ms</text>
+  <path class="ln" d="M100,376 V394"/>
+  <text class="s" x="340" y="466">9 Pydantic-validated tools · 4 reusable skills · limits per case: 12 tool calls, 4 LLM calls, 2 drafts, recursion 30</text>
+</svg>
+<figcaption>Figure 1 — Architecture. Grey boxes are deterministic, blue boxes call Gemini, orange is the guardrail. Red dashed arrows are the recovery paths.</figcaption>
+</figure>
+
+<h3>3.1 Detection (no LLM)</h3>
+<p>For each holding and day <i>t</i>, an OLS regression over the previous 120 days on the market return and on the part of the sector return not explained by the market gives the decomposition <i>r = market contribution + sector contribution + abnormal return</i>. Volatility is estimated robustly (1.4826 × MAD) so that past shocks do not inflate it. A stock is flagged if |r| ≥ 2 % and |z<sub>raw</sub>| ≥ 3 or |z<sub>abnormal</sub>| ≥ 3, or if a data-quality check fails. The estimation window only uses prices confirmed by the second vendor and adjusted for splits, and <b>no information after <i>t</i></b> is ever read (tested).</p>
+
+<h3>3.2 Workflow (LangGraph)</h3>
+<ol>
+  <li><b>quality_gate</b> runs seven data checks (missing, duplicates, non-positive, stale, cross-vendor gap today and yesterday, decimal shift, unadjusted split). A wrong price is <b>never explained by news</b>: it is routed to <b>data_quality_agent</b>, which is purely rule-based (no LLM cost, no risk of a creative story).</li>
+  <li>Otherwise a <b>conditional edge</b> fans out in parallel to <b>market_agent</b> and <b>sector_agent</b>, and to <b>issuer_agent</b> only if |z<sub>abnormal</sub>| ≥ 2 (below this, the factors already explain the move, so one LLM call is saved). If the sector index is down, the sector agent falls back to peer returns.</li>
+  <li><b>synthesize</b> sends the decomposition and all evidence items to Gemini, which returns a Pydantic-validated <code>ExplanationDraft</code>: primary/secondary cause, confidence, summary, uncertainty, cited evidence ids.</li>
+  <li><b>validate</b> runs the grounding check (§4.2). On failure, the list of problems is sent back and Gemini retries <b>once</b>; after a second failure, or any LLM error (quota, timeout, invalid JSON), <b>fallback_rules</b> writes a deterministic report marked "decided by rules".</li>
+  <li><b>finalize</b> produces a report with status <i>pending review</i>; a human approves or corrects it in the Streamlit app.</li>
+</ol>
+<p>The state is a <code>TypedDict</code>; lists (evidence, trace, errors) are merged with <code>operator.add</code> reducers and usage counters (tool calls, tokens, cost) with a custom merge, which lets the three agents write concurrently without overwriting each other.</p>
+
+<h3>3.3 Tools and skills</h3>
+<div class="two">
+<div class="box"><h3>9 tools (LangChain StructuredTool)</h3>
+<p style="margin:0">attribution, market_index, macro_news, sector_index, peer_returns, sector_news, issuer_news, price_quality, vendor_quotes. Inputs are validated with Pydantic (unknown ticker or date → clean error). News tools only return items published <b>before the close</b> and flag old items with <code>in_window=false</code>. A source outage raises <code>SourceUnavailable</code>, which becomes an evidence item of kind <i>error</i>.</p></div>
+<div class="box"><h3>4 reusable skills</h3>
+<p style="margin:0"><b>quantitative_attribution</b> (rules): shares of the move due to market, sector, issuer. <b>news_assessment</b> (LLM, keyword fallback): can this news explain this move? <b>explanation_synthesis</b> (LLM, rules fallback = baseline): compare hypotheses and write. <b>grounding_check</b> (rules): verify the draft. Each skill has typed inputs/outputs and is used by several nodes.</p></div>
+</div>
+
+<h2>4. Model choices and controlled execution</h2>
+<h3>4.1 Model</h3>
+<p>I used <b>Gemini 3.1 Flash-Lite</b> through <code>langchain-google-genai</code>, at temperature 0, with structured output. Reasons: a free API tier (no paid credentials needed to reproduce), native JSON-schema output, and a low price ($0.25 / 1M input tokens, $1.50 / 1M output tokens) that makes cost a non-issue for a daily batch. The task is short-context reasoning over ~10 evidence items, so a small model is enough; the guardrail compensates for its weaknesses. The model name is a setting, so another provider can be swapped in.</p>
+
+<h3>4.2 Guardrail: the grounding check</h3>
+<p>The statement requires that every reported number comes from a visible tool result. The check is deterministic and rejects a draft if:</p>
+<ul>
+  <li>a number in the summary or uncertainty does not appear in any evidence value (as a ratio or a percentage), in a tool summary, or in an evidence timestamp;</li>
+  <li>a cited evidence id does not exist;</li>
+  <li>the cause is not supported by the right kind of evidence (e.g. <i>issuer</i> requires a relevant, in-window issuer news item; <i>sector</i> requires a sector index or peer move);</li>
+  <li>a source failed but the confidence is <i>high</i> or the uncertainty field does not name the outage.</li>
+</ul>
+
+<h3>4.3 Limits, errors, reproducibility, cost</h3>
+<ul>
+  <li><b>Execution limits</b> (one config file): 12 tool calls and 4 LLM calls per investigation, 2 drafts, LangGraph <code>recursion_limit</code> 30, 12 investigations per day (largest P&amp;L impact first); a rate limiter keeps the free tier under quota (0.2 request/s).</li>
+  <li><b>Three LLM modes</b>: <i>live</i> calls Gemini and records every response; <i>replay</i> re-reads them from <code>data/replay/llm_cache.json</code>, keyed by a SHA-256 of model + schema + messages, so the demo and the evaluation run <b>offline, without a key, with identical results</b>; <i>off</i> uses the rules only (the baseline).</li>
+  <li><b>Traces</b>: every node and tool call (arguments, result, latency, error) is appended to the state and exported as JSON per investigation; the same runs are sent to <b>LangSmith</b> through <code>@traceable</code> and LangGraph run names/tags.</li>
+  <li><b>Cost and latency</b> are measured per LLM call (tokens × price) and per investigation (end-to-end wall time).</li>
+  <li><b>Data protection</b>: the API key lives only in a local <code>.env</code> (git-ignored, <code>.env.example</code> provided); all data is fictional.</li>
+  <li><b>Tests</b>: 18 pytest tests (no look-ahead, data checks, routing, guardrail cases, replay determinism, Streamlit smoke test with AppTest).</li>
+</ul>
+
+<h2>5. Experiments</h2>
+<h3>5.1 Annotated dataset</h3>
+<p>54 cases, each a (date, ticker) pair with the expected primary cause. The split is <b>by event</b> and stratified by category (30 dev / 24 test): prompts and thresholds were tuned on dev only, and test was run once at the end.</p>
+<table>
+<tr><th>Scenario</th><th>Expected</th><th class="n">Dev</th><th class="n">Test</th><th>What it tests</th></tr>
+<tr><td>market</td><td>market</td><td class="n">4</td><td class="n">4</td><td>broad sell-off / rally</td></tr>
+<tr><td>sector (+ index outage)</td><td>sector</td><td class="n">5</td><td class="n">4</td><td>sector shock; peers fallback if the index is down</td></tr>
+<tr><td>issuer, mixed market + issuer</td><td>issuer</td><td class="n">6</td><td class="n">6</td><td>company news, with or without a market move the same day</td></tr>
+<tr><td>subtle issuer news</td><td>issuer</td><td class="n">2</td><td class="n">2</td><td>material news without obvious keywords</td></tr>
+<tr><td>keyword trap</td><td>unexplained</td><td class="n">2</td><td class="n">2</td><td>irrelevant news with strong keywords</td></tr>
+<tr><td>stale / post-close news, no news</td><td>unexplained</td><td class="n">4</td><td class="n">2</td><td>look-ahead and priced-in traps; large move without news</td></tr>
+<tr><td>news-feed outage</td><td>unexplained</td><td class="n">1</td><td class="n">1</td><td>source failure: say it, do not invent</td></tr>
+<tr><td>data quality (6 fault types)</td><td>data_quality</td><td class="n">6</td><td class="n">3</td><td>injected price errors</td></tr>
+<tr><th>Total</th><th></th><th class="n">30</th><th class="n">24</th><th>incl. 9 data faults and 3 source failures</th></tr>
+</table>
+
+<h3>5.2 Baseline and metrics</h3>
+<p>The <b>baseline</b> is the same pipeline (same detection, data checks, tools and agents) where the two LLM skills are replaced by their deterministic fallbacks: keyword matching for news and decision rules for the synthesis. This isolates what the LLM adds. Metrics: accuracy and macro-F1 on the primary cause; per-scenario accuracy; <b>false cause rate</b>; grounding pass rate of final reports; <b>first-draft pass rate</b> (share of LLM drafts accepted at once); degraded-source reporting rate; LLM calls, tokens, cost, median and p95 latency. All raw outputs (report + full trace per case) are saved as JSONL in <code>results/eval/</code> and analysed in <code>notebooks/evaluation.ipynb</code>.</p>
+
+<h2>6. Results</h2>
+<h3>6.1 Detection layer</h3>
+<p>Over 250 trading days × 15 holdings (3,750 stock-days), the detector raised 123 flags: 101 linked to an injected event and 22 others (0.6 % of stock-days, the expected noise of a 3-sigma rule; the agents must and do label them "unexplained"). <b>Recall on the 54 annotated cases is 100 %</b>, and the routing to the data-quality branch is correct in 54/54 cases.</p>
+
+<h3>6.2 Baseline vs harness</h3>
+<table>
+<tr><th>Metric</th><th class="n">Baseline (test)</th><th class="n">Gemini + guardrails (test)</th><th class="n">Baseline (dev)</th><th class="n">Gemini (dev)</th></tr>
+<tr><td>Accuracy</td><td class="n">87.5 % (21/24)</td><td class="n"><b>100 % (24/24)</b></td><td class="n">86.7 %</td><td class="n">100 %</td></tr>
+<tr><td>Macro-F1</td><td class="n">0.91</td><td class="n"><b>1.00</b></td><td class="n">0.89</td><td class="n">1.00</td></tr>
+<tr><td>False cause rate</td><td class="n">4.2 %</td><td class="n"><b>0 %</b></td><td class="n">6.7 %</td><td class="n">0 %</td></tr>
+<tr><td>Final reports passing the grounding check</td><td class="n">100 %</td><td class="n">100 %</td><td class="n">100 %</td><td class="n">100 %</td></tr>
+<tr><td>Source outages reported</td><td class="n">100 %</td><td class="n">100 %</td><td class="n">100 %</td><td class="n">100 %</td></tr>
+<tr><td>First LLM draft accepted</td><td class="n">—</td><td class="n">100 %</td><td class="n">—</td><td class="n">54 %</td></tr>
+<tr><td>LLM calls / total cost</td><td class="n">0 / $0</td><td class="n">33 / $0.018</td><td class="n">0 / $0</td><td class="n">49 / $0.028</td></tr>
+<tr><td>Latency per case (median / p95)</td><td class="n">0.02 s / 0.02 s</td><td class="n">8.5 s / 10.4 s</td><td class="n">0.02 s / 0.03 s</td><td class="n">6.2 s / 11.1 s</td></tr>
+</table>
+<figure><img src="fig_categories.png" style="width:82%"><figcaption>Figure 2 — Accuracy per scenario on all 54 cases. Both systems are perfect on the "mechanical" scenarios; the gap is entirely on the cases that require reading the news.</figcaption></figure>
+<p>The baseline's errors are exactly the semantic cases: it misses all subtle issuer news (it answers "unexplained" because no keyword fires) and falls into 3 of the 4 keyword traps, which are its false causes ("CEO cuts the ribbon at a new plant" read as issuer news on a −12 % day). Gemini understands both. Data-quality cases cost nothing because they never reach the LLM.</p>
+
+<h3>6.3 Failure analysis: what the guardrail caught</h3>
+<p>On dev, the grounding check rejected 11 of the 24 first LLM drafts (6 dev cases are data faults and never reach the LLM). Reading every rejection in the traces showed two very different groups:</p>
+<ul>
+  <li><b>9 false positives of the guardrail.</b> In 8 drafts Gemini wrote dates in words ("January 2, 2025"), so "2" and "2025" were seen as invented numbers; one draft used an unexplained "16". Fix on both sides: the prompt imposes YYYY-MM-DD, and the digits of evidence timestamps are allowed. Result on test: <b>100 % of first drafts accepted</b>, which also cut LLM calls and latency.</li>
+  <li><b>2 true hallucinations caught, both on source-outage days.</b> On 2025-11-20 the news feed was down while CURA rose 7.3 %; no news could be retrieved, yet the first draft attributed the move to the issuer. The check refused it ("<i>issuer requires a relevant in-window issuer news item</i>"); Gemini retried with the problem list and concluded <b>unexplained, confidence low</b>, naming the three failed feeds in the uncertainty field. The same happened on a sector-index outage (LUMX, 2025-10-16), corrected to <i>sector</i> using peer returns. This recovery is the failure shown in the demo video.</li>
+</ul>
+<p>The evaluation also exposed two engineering bugs: concurrent SQLite access by the parallel agents (fixed with a locked connection) and a prompt whose evidence order depended on which agent finished first, which broke replay (fixed by sorting the evidence; covered by a test).</p>
+
+<figure><img src="app_trace.png" style="width:88%"><figcaption>Figure 3 — Streamlit "Execution trace" tab: path through the graph, every tool/LLM step with latency, and JSON export.</figcaption></figure>
+
+<h2>7. Application</h2>
+<p>The Streamlit app (<code>app/streamlit_app.py</code>) has three tabs. <b>Daily report</b>: pick a day (five one-click demo scenarios), see the flagged holdings with their P&amp;L impact, run the agents, and read each report as a card with the cause, confidence, decomposition chart and evidence; a <b>human review</b> form (approve / correct cause / comment) saves the decision to <code>outputs/reviews/</code>. <b>Execution trace</b>: the graph path and every step. <b>Evaluation</b>: baseline vs harness on dev or test. The LLM mode (live / replay / off) is a switch, so the demo runs offline.</p>
+<figure><img src="app_report.png" style="width:88%"><figcaption>Figure 4 — Daily report for 2026-01-22 (market sell-off plus an issuer event).</figcaption></figure>
+
+<h2>8. Limitations and improvements</h2>
+<ul>
+  <li><b>Synthetic data.</b> News items are short and clean; real wires are longer, redundant and ambiguous. Next step: plug the same tools into a real price feed and a news API on a small universe, and annotate real cases.</li>
+  <li><b>Small test set.</b> 24/24 is not "perfect": the 95 % confidence interval on accuracy goes down to about 86 %. The two systems saturate on easy scenarios; harder cases (contradictory news, rumours, medium-size moves, two causes of similar size) would discriminate better.</li>
+  <li><b>The guardrail checks numbers and support, not meaning.</b> It cannot see that a good macro headline is used to explain a fall (observed once during development). Improvement: a sign-consistency rule between news sentiment and the move, or a second LLM acting as a critic.</li>
+  <li><b>Latency</b> (8.5 s median) is mostly the free-tier rate limiter, not the model; a paid tier or batching would bring it near 2 s. Cost is already negligible (~$0.73 per 1,000 investigations).</li>
+  <li><b>Detection</b> is a two-factor model with fixed thresholds; adding style factors and per-stock thresholds would reduce the 0.6 % noise flags.</li>
+</ul>
+
+<h2>9. Contribution and use of AI tools</h2>
+<p><b>Contribution.</b> This is an individual project: I designed, implemented, evaluated and documented the whole system.</p>
+<p><b>Use of AI tools.</b> I used an AI coding assistant (Claude) throughout the project, as a pair programmer: to discuss design options (synthetic data vs real data, where to place the guardrail, baseline definition), to generate first versions of modules and tests, to debug (the SQLite concurrency error, the replay nondeterminism), and to restyle the Streamlit app. I made the design decisions, ran every experiment on my own machine with my own API key, read the traces and rejection reasons, and checked the code and figures reported here. Gemini is used only inside the product, at run time. All numbers in this report come from the frozen outputs in <code>results/eval/</code>.</p>
+
+<h3>Reproducing</h3>
+<p><code>pip install -r requirements.txt &amp;&amp; pip install -e .</code> · <code>python scripts/build_snapshot.py</code> · <code>python scripts/evaluate.py --mode off --split test</code> (baseline) · <code>--mode replay</code> (offline harness) or <code>--mode live</code> (needs <code>GOOGLE_API_KEY</code>) · <code>streamlit run app/streamlit_app.py</code> · <code>pytest -q</code>.</p>
+
+</body>
+</html>

@@ -1,0 +1,3045 @@
+{
+ "c6a0d2debf73cb06093bcbaa": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N32",
+     "relevant": true,
+     "direction": "negative",
+     "materiality": "high",
+     "reason": "A EUR 450m fine for market abuse is a significant negative event that directly explains the stock price decline."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 216,
+   "output_tokens": 84,
+   "cost_usd": 0.00018,
+   "latency_ms": 7525.2,
+   "cached": false
+  }
+ },
+ "402a55a565bfb8b7853c2067": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "market",
+   "confidence": "high",
+   "cited_evidence": [
+    "I1",
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "Nimbra Software shares declined by -12.1% following the announcement of a EUR 450.0m fine for market abuse. While the broader market also experienced a significant downturn with a return of -3.9% due to a sovereign rating downgrade, the issuer-specific news was the primary driver of the stock's underperformance. The abnormal return of -8.2% highlights the impact of the regulatory penalty on investor sentiment.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1846,
+   "output_tokens": 173,
+   "cost_usd": 0.000721,
+   "latency_ms": 8409.5,
+   "cached": false
+  }
+ },
+ "2612a67af7ba3a4c3cfb8520": {
+  "parsed": {
+   "primary_cause": "market",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "Caldera Financial (CLDF) declined -5.9% today, primarily driven by a broad market sell-off following a sovereign credit rating downgrade. The market factor accounted for 88.5% of the move, with the market index falling -3.9%. The stock's beta of 1.3 to the market amplified the impact of the broader downturn.",
+   "uncertainty": "None"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1700,
+   "output_tokens": 152,
+   "cost_usd": 0.000653,
+   "latency_ms": 7047.0,
+   "cached": false
+  }
+ },
+ "5b2e7da72371da55f7e32844": {
+  "parsed": {
+   "primary_cause": "market",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "HELN shares declined -6.0% on October 2, 2025, primarily driven by a broad market sell-off. The market factor accounted for 77.4% of the move, consistent with a -3.9% decline in the market index. A sovereign rating downgrade reported earlier in the day triggered widespread risk aversion, contributing to the negative performance.",
+   "uncertainty": "None"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1698,
+   "output_tokens": 154,
+   "cost_usd": 0.0006555,
+   "latency_ms": 18093.8,
+   "cached": false
+  }
+ },
+ "d26053dc021bc040c01618c6": {
+  "parsed": {
+   "primary_cause": "market",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "HELN shares declined -6.0% following a broad market sell-off triggered by a sovereign rating downgrade. The market factor accounted for 77.4% of the move, with the market index returning -3.9%. The stock's performance was largely consistent with its beta of 1.2, as no significant company-specific news was identified.",
+   "uncertainty": "None"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1735,
+   "output_tokens": 150,
+   "cost_usd": 0.00065875,
+   "latency_ms": 67888.6,
+   "cached": false
+  }
+ },
+ "2372c1247f946d32fe30d365": {
+  "parsed": {
+   "primary_cause": "market",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "Travelia Group shares declined -6.1% on 2025-10-02, primarily driven by broader market weakness. The market factor accounted for 69.3% of the move, consistent with a -3.9% decline in the market index. Macro news regarding cooling inflation contributed to the overall market sentiment.",
+   "uncertainty": "The sector index tool returned an error (S9), preventing a direct verification of sector-specific index performance, though peer returns were available."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1833,
+   "output_tokens": 172,
+   "cost_usd": 0.00071625,
+   "latency_ms": 1216.1,
+   "cached": false
+  }
+ },
+ "f34eeba83d484840bbb7d63d": {
+  "parsed": {
+   "primary_cause": "market",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "Brisk Foods declined -4.2% on 2025-10-02, primarily driven by broader market weakness. The market factor accounted for 96.4% of the move, consistent with a market index return of -3.9%. Macro news regarding cooling inflation contributed to the overall market sentiment. No significant issuer-specific news was identified to explain the price action.",
+   "uncertainty": "None"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1700,
+   "output_tokens": 157,
+   "cost_usd": 0.0006605,
+   "latency_ms": 5562.8,
+   "cached": false
+  }
+ },
+ "dbe69054e496b61e33899461": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N24",
+     "relevant": true,
+     "direction": "negative",
+     "materiality": "high",
+     "reason": "A EUR 450m fine for market abuse is a significant negative event that directly impacts the company's financial position and reputation."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 215,
+   "output_tokens": 88,
+   "cost_usd": 0.00018575,
+   "latency_ms": 53211.8,
+   "cached": false
+  }
+ },
+ "ce0716b8ba4f105b57c63aed": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "I1",
+    "M1"
+   ],
+   "summary": "Maison Verde shares declined -8.1% on August 28, 2025. The move was primarily driven by company-specific news regarding a EUR 450m fine imposed by the competition authority for market abuse (I1). Quantitative decomposition confirms that 91.9% of the move is attributed to abnormal returns (M1).",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1870,
+   "output_tokens": 145,
+   "cost_usd": 0.000685,
+   "latency_ms": 6186.3,
+   "cached": false
+  }
+ },
+ "2a8ec6d1bfc81e56f6122883": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "I1",
+    "M1"
+   ],
+   "summary": "Maison Verde shares declined by -8.1% following the announcement of a EUR 450m fine for market abuse. The issuer-specific news accounts for 91.9% of the move, as indicated by the abnormal return. Market and sector factors had negligible impacts on the daily performance.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1908,
+   "output_tokens": 132,
+   "cost_usd": 0.000675,
+   "latency_ms": 1312.4,
+   "cached": false
+  }
+ },
+ "d7a9ebba660431050f9847aa": {
+  "parsed": {
+   "primary_cause": "sector",
+   "secondary_cause": "none",
+   "confidence": "medium",
+   "cited_evidence": [
+    "M1",
+    "S1"
+   ],
+   "summary": "Nimbra Software declined -5.9% on 2025-09-04. The move was primarily driven by the TECH sector, which experienced a return of -6.2% and accounted for 102.9% of the stock's move. The stock's abnormal return was negligible at 3.5% of the total move.",
+   "uncertainty": "The sector_news tool returned an error (IndexError), preventing a review of specific sector-wide news events that may have contributed to the TECH index decline."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1797,
+   "output_tokens": 177,
+   "cost_usd": 0.00071475,
+   "latency_ms": 12569.4,
+   "cached": false
+  }
+ },
+ "97ee566cec8de2791636b886": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N28",
+     "relevant": false,
+     "direction": "negative",
+     "materiality": "high",
+     "reason": "The news was published on 2025-09-10, which is outside the trading window for the move on 2025-09-18."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 213,
+   "output_tokens": 99,
+   "cost_usd": 0.00020175,
+   "latency_ms": 6440.3,
+   "cached": false
+  }
+ },
+ "81c31bcf89a9a7d0710e869b": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "Q1",
+    "M1",
+    "S9"
+   ],
+   "summary": "Quobit Systems shares declined -10.4% on 2025-09-18, closing at 26.76. While the quantitative decomposition attributes 112.0% of the move to an abnormal return, there is no recent company-specific news to explain this drop. Previous news regarding earnings from 2025-09-10 is outside the trading window and already priced.",
+   "uncertainty": "The sector_index tool returned an error (S9), preventing a full assessment of sector-wide performance, and no specific issuer news was identified for the date of the move."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 2046,
+   "output_tokens": 201,
+   "cost_usd": 0.000813,
+   "latency_ms": 5525.6,
+   "cached": false
+  }
+ },
+ "cd62e211023688b6a72f2c4f": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N35",
+     "relevant": true,
+     "direction": "positive",
+     "materiality": "high",
+     "reason": "Confirmation of exclusive acquisition talks is a major catalyst that typically drives significant share price appreciation."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 220,
+   "output_tokens": 77,
+   "cost_usd": 0.0001705,
+   "latency_ms": 4577.5,
+   "cached": false
+  }
+ },
+ "5707565d0399a39d3ae024f3": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "I1",
+    "M1"
+   ],
+   "summary": "Vantor Power shares rose 10.9% today, driven primarily by company-specific news. The board confirmed it is in exclusive talks regarding a potential all-cash acquisition of the company, as noted in evidence I1. Quantitative decomposition confirms that 90.1% of the move is attributed to this abnormal return, while market and sector factors had negligible impacts.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1848,
+   "output_tokens": 146,
+   "cost_usd": 0.000681,
+   "latency_ms": 7786.8,
+   "cached": false
+  }
+ },
+ "3f1e62272cc9b93d8e35474f": {
+  "parsed": {
+   "primary_cause": "market",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "Caldera Financial (CLDF) rose 8.7% on October 2, 2025, driven primarily by a broad market rally. The market factor accounted for 78.3% of the move, supported by a 4.5% increase in the market index. This positive sentiment followed news that inflation cooled more than expected, fueling expectations for future rate cuts.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1813,
+   "output_tokens": 155,
+   "cost_usd": 0.00068575,
+   "latency_ms": 5303.0,
+   "cached": false
+  }
+ },
+ "3464482616b41c69df53f690": {
+  "parsed": {
+   "primary_cause": "market",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "Caldera Financial rose 8.7% on October 2, driven primarily by a broad market rally. The market factor accounted for 78.3% of the move, supported by a 4.5% increase in the market index. Macro news regarding cooling inflation provided a strong catalyst for the positive market sentiment.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1850,
+   "output_tokens": 141,
+   "cost_usd": 0.000674,
+   "latency_ms": 2963.5,
+   "cached": false
+  }
+ },
+ "d54737cb808310c921746cfb": {
+  "parsed": {
+   "primary_cause": "sector",
+   "secondary_cause": "none",
+   "confidence": "medium",
+   "cited_evidence": [
+    "M1",
+    "S1"
+   ],
+   "summary": "Lumexa Semiconductors declined -5.2% on October 16, 2025, primarily driven by a broad sell-off in the technology sector. The sector index return of -5.2% accounted for 95.0% of the stock's move. Market-wide factors and company-specific news had negligible impacts on the daily performance.",
+   "uncertainty": "The sector_news tool (S8) returned an InterfaceError, preventing a detailed review of specific industry-wide news events that may have triggered the sector decline."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1811,
+   "output_tokens": 176,
+   "cost_usd": 0.00071675,
+   "latency_ms": 10929.4,
+   "cached": false
+  }
+ },
+ "b40eaf1b48cb28b54a078125": {
+  "parsed": {
+   "primary_cause": "sector",
+   "secondary_cause": "none",
+   "confidence": "medium",
+   "cited_evidence": [
+    "M1",
+    "S1",
+    "S8"
+   ],
+   "summary": "Lumexa Semiconductors declined by -5.2% on 10-16. The move was primarily driven by the TECH sector, which accounted for 95.0% of the return. The sector index return was -5.2%, significantly underperforming the broader market.",
+   "uncertainty": "The sector_news tool returned an InterfaceError, preventing a detailed analysis of specific sector-wide catalysts."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1845,
+   "output_tokens": 152,
+   "cost_usd": 0.00068925,
+   "latency_ms": 4910.0,
+   "cached": false
+  }
+ },
+ "1349a441cd9aabbbae2eed9a": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N48",
+     "relevant": true,
+     "direction": "negative",
+     "materiality": "high",
+     "reason": "The 18% earnings miss and margin compression are significant negative catalysts that directly explain the stock's decline."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 212,
+   "output_tokens": 83,
+   "cost_usd": 0.0001775,
+   "latency_ms": 7784.2,
+   "cached": false
+  }
+ },
+ "78e98616018e713a50f506df": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "I1",
+    "M1"
+   ],
+   "summary": "Arden Bank shares declined -8.5% today, significantly underperforming the broader market. The move was driven by the company's quarterly earnings report, which showed EPS 18.0% below consensus estimates due to margin compression. Quantitative decomposition confirms that the abnormal return accounts for 100.6% of the total price move.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1859,
+   "output_tokens": 140,
+   "cost_usd": 0.00067475,
+   "latency_ms": 2898.3,
+   "cached": false
+  }
+ },
+ "b65f1238f48a413dde61eb25": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "M1",
+    "I9"
+   ],
+   "summary": "Curavia Pharma shares rose 7.3% on the day. The move was driven by an abnormal return of 8.7%, which accounts for 119.7% of the total price action. Market and sector factors contributed negatively to the performance, with market returns of -1.3% and sector returns of -1.4%.",
+   "uncertainty": "The issuer_news, macro_news, and sector_news sources returned HTTP 503 errors, preventing confirmation of specific company-level catalysts."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1980,
+   "output_tokens": 171,
+   "cost_usd": 0.0007515,
+   "latency_ms": 4365.7,
+   "cached": false
+  }
+ },
+ "bf5c782c8efa14f117531080": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "M1",
+    "I9"
+   ],
+   "summary": "Curavia Pharma shares rose 7.3% on 2025-11-20, significantly outperforming the broader market and health sector. While the quantitative decomposition indicates that 119.7% of the move is attributed to an abnormal return, we cannot confirm a specific issuer-level catalyst. The news API returned an error, preventing verification of any company-specific developments that would justify this price action.",
+   "uncertainty": "The issuer_news, macro_news, and sector_news sources are unavailable due to HTTP errors, preventing confirmation of any news-driven catalysts."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 2046,
+   "output_tokens": 186,
+   "cost_usd": 0.0007905,
+   "latency_ms": 10088.4,
+   "cached": false
+  }
+ },
+ "40e1e06d0dafda354ed65ba4": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N60",
+     "relevant": false,
+     "direction": "neutral",
+     "materiality": "low",
+     "reason": "The news was published outside the trading window and is considered routine."
+    },
+    {
+     "news_id": "N64",
+     "relevant": false,
+     "direction": "neutral",
+     "materiality": "low",
+     "reason": "Announcing a date for quarterly results is a routine corporate event and lacks material impact on stock price."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 267,
+   "output_tokens": 141,
+   "cost_usd": 0.00027825,
+   "latency_ms": 6381.7,
+   "cached": false
+  }
+ },
+ "f93c002b178dc753e1334160": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "M1",
+    "I2"
+   ],
+   "summary": "Curavia Pharma shares rose 7.8% today, significantly outperforming both the market and the health sector. While the abnormal return accounts for 113.3% of the move, there is no material issuer news to explain this performance. The only available news item, I2, relates to a routine announcement of the quarterly results date, which lacks material impact.",
+   "uncertainty": "The primary driver of the 8.9% abnormal return remains unidentified as no material news or sector-specific catalysts were detected."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1978,
+   "output_tokens": 170,
+   "cost_usd": 0.0007495,
+   "latency_ms": 16284.2,
+   "cached": false
+  }
+ },
+ "a8999397b3d91e01205fb219": {
+  "parsed": {
+   "primary_cause": "market",
+   "secondary_cause": "sector",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "M3",
+    "S1"
+   ],
+   "summary": "Maison Verde shares declined -7.0% today, primarily driven by a broad market sell-off following a surprise 75bp interest rate hike by the central bank. The market factor accounted for 79.2% of the move, while the consumer sector contributed an additional 20.9% to the decline. The stock's performance was largely consistent with its beta exposure, as the abnormal return was negligible at 0.1%.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1874,
+   "output_tokens": 175,
+   "cost_usd": 0.000731,
+   "latency_ms": 2735.4,
+   "cached": false
+  }
+ },
+ "03edaf9bc40be9759cffd9e5": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N78",
+     "relevant": true,
+     "direction": "negative",
+     "materiality": "high",
+     "reason": "The significant downward revision of full-year revenue guidance is a major negative catalyst that directly explains the stock's decline."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 222,
+   "output_tokens": 84,
+   "cost_usd": 0.0001815,
+   "latency_ms": 8573.1,
+   "cached": false
+  }
+ },
+ "d64de0083bb33bf4f1073e6f": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "market",
+   "confidence": "high",
+   "cited_evidence": [
+    "I1",
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "Genora Bio shares declined -14.5% on January 22, 2026, primarily driven by company-specific news. The issuer announced a significant downward revision to full-year revenue guidance, now expecting growth of 1.0% to 2.0% compared to previous expectations of 6.0% to 8.0%. This issuer-specific factor accounted for 76.0% of the move. A broader market decline, triggered by a surprise 75.0bp central bank rate hike, also contributed to the stock's performance.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 2062,
+   "output_tokens": 203,
+   "cost_usd": 0.00082,
+   "latency_ms": 6446.9,
+   "cached": false
+  }
+ },
+ "7336cfd7235ccba93c039658": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "market",
+   "confidence": "high",
+   "cited_evidence": [
+    "I1",
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "Genora Bio shares declined -14.5% primarily due to a significant downward revision in full-year revenue guidance, which now expects growth of 1.0% to 2.0% compared to previous expectations of 6.0% to 8.0%. This issuer-specific news accounts for 76.0% of the move. A broader market decline, driven by a surprise 75.0bp central bank rate hike, also contributed to the negative performance.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 2100,
+   "output_tokens": 182,
+   "cost_usd": 0.000798,
+   "latency_ms": 6450.9,
+   "cached": false
+  }
+ },
+ "7d3348b7e3a539852bdb523a": {
+  "parsed": {
+   "primary_cause": "market",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "Caldera Financial shares declined -8.0% on January 29, 2026. The move was primarily driven by a broad market sell-off, which accounted for 82.5% of the total return. This market decline was triggered by a global PMI collapse that revived recession fears. The stock's abnormal return of -1.4% was not statistically significant.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1816,
+   "output_tokens": 156,
+   "cost_usd": 0.000688,
+   "latency_ms": 1662.9,
+   "cached": false
+  }
+ },
+ "ea53324f54085be10aaf0092": {
+  "parsed": {
+   "primary_cause": "market",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "Caldera Financial declined -8.0% today, primarily driven by a broad market sell-off. The market factor accounted for 82.5% of the move, consistent with a -4.6% decline in the market index. This downturn was triggered by a global PMI collapse that revived recession fears, as noted in M3.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1854,
+   "output_tokens": 145,
+   "cost_usd": 0.000681,
+   "latency_ms": 4244.0,
+   "cached": false
+  }
+ },
+ "cc4577dbdaf8f1c78814b9cf": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N81",
+     "relevant": false,
+     "direction": "negative",
+     "materiality": "high",
+     "reason": "The news was published on 2026-01-28, which is outside the trading window for 2026-02-05, meaning it was already priced in."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 215,
+   "output_tokens": 103,
+   "cost_usd": 0.00020825,
+   "latency_ms": 17081.9,
+   "cached": false
+  }
+ },
+ "8b6c857c63f14a20ea5d3d36": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "M1",
+    "I1"
+   ],
+   "summary": "Vantor Power shares declined -8.7% on 2026-02-05. While the abnormal return accounts for 92.9% of the move, there is no relevant issuer news within the trading window to explain this performance. Previous news regarding an 18.0% earnings miss was published on 2026-01-28 and is considered already priced in.",
+   "uncertainty": "The primary driver of the -8.0% abnormal return remains unidentified as no current issuer-specific news was found."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1894,
+   "output_tokens": 180,
+   "cost_usd": 0.0007435,
+   "latency_ms": 4708.2,
+   "cached": false
+  }
+ },
+ "c939eae36eed5250aade556f": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N89",
+     "relevant": true,
+     "direction": "positive",
+     "materiality": "high",
+     "reason": "The contract win represents a significant revenue increase, directly justifying the positive stock move."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 214,
+   "output_tokens": 76,
+   "cost_usd": 0.0001675,
+   "latency_ms": 2648.3,
+   "cached": false
+  }
+ },
+ "fe71936880126a13747c0d7e": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "I1",
+    "M1"
+   ],
+   "summary": "Nimbra Software shares rose 6.8% today, significantly outperforming the broader market and the TECH sector. The move was primarily driven by company-specific news regarding a major multi-year contract win, which represents a significant revenue increase. This issuer-specific factor accounts for 117.7% of the total move, while market and sector factors provided minor headwinds.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1845,
+   "output_tokens": 146,
+   "cost_usd": 0.00068025,
+   "latency_ms": 6450.5,
+   "cached": false
+  }
+ },
+ "6badb9ed40c9e3e64530c046": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N96",
+     "relevant": true,
+     "direction": "negative",
+     "materiality": "high",
+     "reason": "A product recall affecting 15% of annual sales is a significant negative event that directly explains the stock price decline."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 215,
+   "output_tokens": 84,
+   "cost_usd": 0.00017975,
+   "latency_ms": 4298.0,
+   "cached": false
+  }
+ },
+ "db7509e97d2be79fbbb01d76": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "I1",
+    "M1"
+   ],
+   "summary": "Caldera Financial shares declined -8.2% today, driven primarily by company-specific news. The company announced a recall of its flagship product, which is expected to impact 15.0% of annual sales. This negative development resulted in an abnormal return contribution of 136.7% of the total move, significantly outweighing the positive contributions from the broader market and sector.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1862,
+   "output_tokens": 149,
+   "cost_usd": 0.000689,
+   "latency_ms": 4495.8,
+   "cached": false
+  }
+ },
+ "5e93a448d796a38978d8ba7b": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N100",
+     "relevant": false,
+     "direction": "neutral",
+     "materiality": "low",
+     "reason": "The opening of a training centre is a routine corporate event and lacks the materiality to drive a significant stock price move."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 218,
+   "output_tokens": 84,
+   "cost_usd": 0.0001805,
+   "latency_ms": 46472.8,
+   "cached": false
+  }
+ },
+ "dfc2350e88101b8dfeb30746": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "market",
+   "confidence": "low",
+   "cited_evidence": [
+    "Q1",
+    "M1",
+    "M2",
+    "I1"
+   ],
+   "summary": "QBIT shares declined -12.2% today, significantly underperforming the broader market and the TECH sector. While the market and sector contributed to the move, 90.1% of the decline is attributed to an abnormal return with a z-score of -12.5. No material company-specific news was identified to explain this magnitude of selling, as the only available news regarding a new training center is neutral.",
+   "uncertainty": "The primary driver of the -11.0% abnormal return remains unidentified as no material issuer news was found to justify the move."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1863,
+   "output_tokens": 196,
+   "cost_usd": 0.00075975,
+   "latency_ms": 3369.8,
+   "cached": false
+  }
+ },
+ "84a26164c8960cbd3b3ed5fc": {
+  "parsed": {
+   "primary_cause": "sector",
+   "secondary_cause": "none",
+   "confidence": "medium",
+   "cited_evidence": [
+    "M1",
+    "S1",
+    "S8"
+   ],
+   "summary": "Curavia Pharma shares declined -6.7% on 2026-03-12. The move was primarily driven by the health sector, which accounted for 80.8% of the decline. The sector index return was -5.1% with an excess return of -5.8%.",
+   "uncertainty": "The sector_news tool returned an error (IndexError: tuple index out of range), preventing confirmation of specific sector-wide news events."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1792,
+   "output_tokens": 168,
+   "cost_usd": 0.0007,
+   "latency_ms": 3662.4,
+   "cached": false
+  }
+ },
+ "7a16a2212ee4a9c38fea211c": {
+  "parsed": {
+   "primary_cause": "sector",
+   "secondary_cause": "none",
+   "confidence": "medium",
+   "cited_evidence": [
+    "M1",
+    "S2",
+    "S3"
+   ],
+   "summary": "Maison Verde shares declined -5.4% today, primarily driven by a broad downturn in the consumer sector. The sector factor accounted for 94.5% of the move, consistent with peer performance which showed a mean return of -4.1%. This sector-wide weakness follows news that monthly retail sales fell 2.1% against expectations of a 0.3% increase.",
+   "uncertainty": "The sector_index tool (S9) returned an error, requiring reliance on peer returns and news to confirm the sector-driven nature of the move."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1994,
+   "output_tokens": 186,
+   "cost_usd": 0.0007775,
+   "latency_ms": 7024.3,
+   "cached": false
+  }
+ },
+ "7efff4574602582a871392ed": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N112",
+     "relevant": false,
+     "direction": "neutral",
+     "materiality": "low",
+     "reason": "Routine announcement of earnings date is not considered material enough to drive a significant stock move."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 211,
+   "output_tokens": 78,
+   "cost_usd": 0.00016975,
+   "latency_ms": 2533.9,
+   "cached": false
+  }
+ },
+ "98ecb9e0e791347a2565902d": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "market",
+   "confidence": "low",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "I1"
+   ],
+   "summary": "Caldera Financial shares declined -11.1% on 2026-04-16. While the market and sector indices contributed to the downward pressure, the majority of the move is attributed to an abnormal return of -9.1%. No material issuer-specific news was identified to explain this significant deviation, as the only available news item (I1) was a routine announcement of the earnings date.",
+   "uncertainty": "The primary driver of the -9.1% abnormal return remains unidentified as no material company-specific news was found."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1836,
+   "output_tokens": 184,
+   "cost_usd": 0.000735,
+   "latency_ms": 69257.1,
+   "cached": false
+  }
+ },
+ "f0550c6dbc6fbc991148d4d7": {
+  "parsed": {
+   "primary_cause": "sector",
+   "secondary_cause": "market",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "S1",
+    "S3"
+   ],
+   "summary": "GENO declined -9.9% on 2026-04-23, primarily driven by a -7.4% drop in the HEALTH sector index. This sector-wide weakness, which accounted for 73.6% of the move, follows news of government-imposed drug price caps on the 50 most reimbursed drugs. The broader market also contributed to the decline, with a -2.0% return accounting for 19.4% of the stock's move.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1825,
+   "output_tokens": 187,
+   "cost_usd": 0.00073675,
+   "latency_ms": 48374.3,
+   "cached": false
+  }
+ },
+ "7505c6d2543a6b6e0ea72004": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N119",
+     "relevant": true,
+     "direction": "negative",
+     "materiality": "high",
+     "reason": "CEO resignation combined with an accounting review regarding revenue recognition is a major negative catalyst for the stock."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 213,
+   "output_tokens": 80,
+   "cost_usd": 0.00017325,
+   "latency_ms": 10929.2,
+   "cached": false
+  }
+ },
+ "9f4d429bec948ed2f9b7207e": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "I1",
+    "M1"
+   ],
+   "summary": "Quobit Systems shares declined -8.2% on May 14, 2026. The move was driven by company-specific news regarding the CEO's resignation and the initiation of an independent accounting review into revenue recognition. This issuer-specific factor accounts for 106.7% of the total move, significantly outweighing minor market and sector contributions.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1851,
+   "output_tokens": 146,
+   "cost_usd": 0.00068175,
+   "latency_ms": 1529.8,
+   "cached": false
+  }
+ },
+ "08b0877310453c036acffd1e": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "I1",
+    "M1"
+   ],
+   "summary": "Quobit Systems shares declined -8.2% following the announcement of the CEO's resignation and the initiation of an independent accounting review regarding revenue recognition. This issuer-specific news accounts for 106.7% of the move, with an abnormal return of -8.7%. Market and sector factors had negligible impacts on the stock's performance.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1889,
+   "output_tokens": 142,
+   "cost_usd": 0.00068525,
+   "latency_ms": 16675.6,
+   "cached": false
+  }
+ },
+ "3b0219c13aa82a5a0f1d4fa5": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N119",
+     "relevant": false,
+     "direction": "negative",
+     "materiality": "high",
+     "reason": "The news was published outside the trading window and is already priced in."
+    },
+    {
+     "news_id": "N123",
+     "relevant": true,
+     "direction": "positive",
+     "materiality": "high",
+     "reason": "Confirmation of acquisition talks is a major positive catalyst that explains the stock price increase."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 279,
+   "output_tokens": 140,
+   "cost_usd": 0.00027975,
+   "latency_ms": 1112.5,
+   "cached": false
+  }
+ },
+ "f5e722962993124a92fde283": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "I2",
+    "M1"
+   ],
+   "summary": "QBIT rose 11.5% today, driven primarily by company-specific news. The board confirmed the company is in exclusive talks regarding a potential all-cash acquisition, which accounts for 98.7% of the move. Market and sector factors had negligible impacts on the stock's performance.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1990,
+   "output_tokens": 132,
+   "cost_usd": 0.0006955,
+   "latency_ms": 4913.0,
+   "cached": false
+  }
+ },
+ "18ca59465ca1b96a85f14fcf": {
+  "parsed": {
+   "primary_cause": "market",
+   "secondary_cause": "none",
+   "confidence": "medium",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "M3",
+    "S8"
+   ],
+   "summary": "Caldera Financial shares declined -8.1% on June 18, 2026, primarily driven by a broad market sell-off. The market factor accounted for 77.9% of the move, following a surprise 75bp interest rate hike by the central bank. The stock's performance was largely consistent with the broader market, which saw all 20 tracked stocks move in the same direction.",
+   "uncertainty": "The sector news feed (S8) returned an error, preventing a full assessment of potential sector-specific news impacts."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1954,
+   "output_tokens": 192,
+   "cost_usd": 0.0007765,
+   "latency_ms": 5097.5,
+   "cached": false
+  }
+ },
+ "b7d5e02870a5df81b362e77d": {
+  "parsed": {
+   "primary_cause": "market",
+   "secondary_cause": "none",
+   "confidence": "medium",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "M3",
+    "S8"
+   ],
+   "summary": "Caldera Financial shares declined -8.1% on June 18, 2026, primarily driven by a broad market sell-off. The market factor accounted for 77.9% of the move, following a surprise 75bp interest rate hike by the central bank. Sector-specific factors and issuer-specific news had negligible impacts on the stock's performance.",
+   "uncertainty": "The sector news feed returned an error (IndexError: tuple index out of range), preventing a full assessment of potential sector-specific news."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1988,
+   "output_tokens": 188,
+   "cost_usd": 0.000779,
+   "latency_ms": 7987.9,
+   "cached": false
+  }
+ },
+ "9014952777248507aefa3ce9": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N133",
+     "relevant": false,
+     "direction": "neutral",
+     "materiality": "low",
+     "reason": "Charity events and employee donations are routine corporate social responsibility activities and do not impact the company's financial outlook or stock price."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 215,
+   "output_tokens": 87,
+   "cost_usd": 0.00018425,
+   "latency_ms": 25941.7,
+   "cached": false
+  }
+ },
+ "a9cb81534f042eacc3ec48f5": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "M1",
+    "I1",
+    "S9"
+   ],
+   "summary": "LUMX shares rose 8.8% today, significantly outperforming the broader market which declined -0.7%. While the quantitative decomposition attributes 106.6% of the move to an abnormal return, there is no material issuer-specific news to explain this price action. The only available news item, I1, relates to a routine charity event and is not considered a market-moving catalyst.",
+   "uncertainty": "The sector index data source (S9) returned an error, preventing a full assessment of sector-wide performance, and no material news was identified to explain the 9.4% abnormal return."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 2008,
+   "output_tokens": 198,
+   "cost_usd": 0.000799,
+   "latency_ms": 4549.7,
+   "cached": false
+  }
+ },
+ "8589e0c45729c0bbc85b791c": {
+  "parsed": {
+   "primary_cause": "sector",
+   "secondary_cause": "none",
+   "confidence": "medium",
+   "cited_evidence": [
+    "M1",
+    "S2",
+    "S3"
+   ],
+   "summary": "Nimbra Software declined -5.9% on September 4, 2025, primarily driven by a broad downturn in the technology sector. Sector-wide weakness, which accounted for 102.9% of the move, was triggered by new export restrictions on advanced chips requiring licences for high-end semiconductor shipments. Peer returns in the sector averaged -6.2%, confirming the systemic nature of the decline.",
+   "uncertainty": "The sector_index tool (S9) returned an error, requiring reliance on peer return data and news sentiment to confirm the sector-driven move."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1971,
+   "output_tokens": 190,
+   "cost_usd": 0.00077775,
+   "latency_ms": 7959.8,
+   "cached": false
+  }
+ },
+ "b862a9f8d1c6bb0a4f9d1ce3": {
+  "parsed": {
+   "primary_cause": "sector",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "M1",
+    "S2",
+    "S3",
+    "S9"
+   ],
+   "summary": "Nimbra Software declined -5.9% on 09-04, primarily driven by a broad sell-off in the technology sector. Sector-wide weakness, evidenced by a -6.2% return in the sector index and a -6.2% mean return among peers, accounts for 102.9% of the move. This decline follows news of new export restrictions on advanced chips, which negatively impacted the sector. The stock's abnormal return was negligible at -0.2%.",
+   "uncertainty": "The sector_index tool (S9) returned an error, requiring reliance on peer return data and news sentiment to confirm the sector-driven nature of the move."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 2005,
+   "output_tokens": 218,
+   "cost_usd": 0.00082825,
+   "latency_ms": 3922.8,
+   "cached": false
+  }
+ },
+ "bcff62aa70d0103242acccec": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "M1",
+    "I1"
+   ],
+   "summary": "Quobit Systems shares declined -10.4% on 2025-09-18. While the abnormal return component accounts for 112.0% of the move, there is no relevant issuer news within the trading window to explain this drop. Previous news regarding an 18.0% earnings miss was published on 2025-09-10 and is considered stale.",
+   "uncertainty": "The primary driver of the -11.6% abnormal return remains unidentified as no recent company-specific news or catalysts were found."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1894,
+   "output_tokens": 183,
+   "cost_usd": 0.000748,
+   "latency_ms": 9274.2,
+   "cached": false
+  }
+ },
+ "237f7e7ef9444bcb441e88f8": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "medium",
+   "cited_evidence": [
+    "I1",
+    "M1"
+   ],
+   "summary": "Vantor Power shares rose 10.9% today, driven primarily by company-specific news. The board confirmed it is in exclusive talks regarding a potential all-cash acquisition, which accounts for 90.1% of the move. Market and sector factors had a negligible impact on the stock's performance.",
+   "uncertainty": "The sector news feed (S8) returned an error, preventing a full check for broader industry-related developments."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1929,
+   "output_tokens": 156,
+   "cost_usd": 0.00071625,
+   "latency_ms": 4815.0,
+   "cached": false
+  }
+ },
+ "705bb32a769d8d965cb499e3": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "sector",
+   "confidence": "low",
+   "cited_evidence": [
+    "M1",
+    "S2",
+    "S3"
+   ],
+   "summary": "LUMX declined -5.2% on 2025-10-16. The move was primarily driven by issuer-specific factors, which accounted for 99.3% of the return with an abnormal return of -5.2%. Sector-wide weakness, evidenced by a -4.2% mean return among peers and news regarding new export restrictions on advanced chips, contributed 80.2% to the move. No specific company news was identified to explain the issuer-specific component.",
+   "uncertainty": "The sector_index tool (S9) failed due to a feed timeout, and no specific company news was found to explain the large abnormal return component."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1878,
+   "output_tokens": 211,
+   "cost_usd": 0.000786,
+   "latency_ms": 1779.7,
+   "cached": false
+  }
+ },
+ "b22bd1e8d21675921c83872f": {
+  "parsed": {
+   "primary_cause": "sector",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "M1",
+    "S2",
+    "S3",
+    "S9"
+   ],
+   "summary": "LUMX declined -5.2% on 2025-10-16. The move was primarily driven by sector-wide weakness, as evidenced by peer returns averaging -4.2% and news regarding new export restrictions on advanced chips. While the abnormal return component was -5.2%, no company-specific news was identified to explain this portion of the move. The sector index data was unavailable due to a feed timeout.",
+   "uncertainty": "sector_index"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1929,
+   "output_tokens": 175,
+   "cost_usd": 0.00074475,
+   "latency_ms": 4650.6,
+   "cached": false
+  }
+ },
+ "cb88731e2259ecdd2bb66b25": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "medium",
+   "cited_evidence": [
+    "I1",
+    "Q1"
+   ],
+   "summary": "Arden Bank shares declined from 110.5 to 101.1, representing a significant move. The primary driver was the quarterly earnings report, where EPS came in 18.0% below consensus due to weaker margins. This issuer-specific news aligns with the observed negative price action.",
+   "uncertainty": "The attribution tool returned an InterfaceError (M91), preventing a precise quantitative breakdown of the market and sector contributions."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1365,
+   "output_tokens": 155,
+   "cost_usd": 0.00057375,
+   "latency_ms": 5310.5,
+   "cached": false
+  }
+ },
+ "4e9f1ba118ecb56af13be806": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "M1",
+    "I9"
+   ],
+   "summary": "Curavia Pharma shares rose 7.3% on 2025-11-20. While the quantitative decomposition indicates that 119.7% of the move is attributed to an abnormal return, we cannot confirm an issuer-specific catalyst. The news API returned an error, preventing verification of any company-specific developments.",
+   "uncertainty": "The issuer_news source (I9) returned an HTTP 503 error, and the sector_news source (S8) returned an InterfaceError, leaving the primary driver of the abnormal return unknown."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1885,
+   "output_tokens": 182,
+   "cost_usd": 0.00074425,
+   "latency_ms": 5615.0,
+   "cached": false
+  }
+ },
+ "120194d6d14c43b23f0fb284": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "I9",
+    "M1"
+   ],
+   "summary": "Curavia Pharma shares rose 7.3% today, significantly outperforming the broader market and the health sector. While the abnormal return accounts for 119.7% of the move, we cannot confirm an issuer-specific catalyst. The news feed is currently unavailable due to a service error, preventing verification of any company-specific developments.",
+   "uncertainty": "The issuer_news tool returned an error, preventing the identification of any company-specific news that could explain the 8.7% abnormal return."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1918,
+   "output_tokens": 168,
+   "cost_usd": 0.0007315,
+   "latency_ms": 4002.3,
+   "cached": false
+  }
+ },
+ "37f1b7f6773d4ac9b5d94d6b": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "Q1",
+    "I2",
+    "M91"
+   ],
+   "summary": "Curavia Pharma shares rose 7.8% on 2025-12-18, closing at 60.99 compared to the previous close of 56.57. While the issuer announced a date for quarterly results, this is a routine event and does not explain the move. Market and sector factors were negative, failing to account for the positive price action.",
+   "uncertainty": "The attribution tool returned an InterfaceError (M91), preventing a definitive quantitative breakdown of the move. The primary cause remains unexplained as no material issuer news was identified."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1471,
+   "output_tokens": 191,
+   "cost_usd": 0.00065425,
+   "latency_ms": 5379.2,
+   "cached": false
+  }
+ },
+ "70d641510198e586a965e75e": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "Q1",
+    "I2",
+    "M91"
+   ],
+   "summary": "Curavia Pharma shares rose 7.8% from 56.6 to 61.0. While the stock outperformed the broader market return of -0.3% and the health sector return of -1.3%, no material issuer-specific news was identified to explain the move. The news item I2 regarding the announcement of quarterly results is considered routine and lacks material impact.",
+   "uncertainty": "The attribution tool M91 returned an InterfaceError, preventing a definitive quantitative decomposition of the move. Consequently, the primary driver remains unexplained."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1504,
+   "output_tokens": 183,
+   "cost_usd": 0.0006505,
+   "latency_ms": 4982.8,
+   "cached": false
+  }
+ },
+ "1ed4bde4fbc9b3144bec868d": {
+  "parsed": {
+   "primary_cause": "sector",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "S1",
+    "S3"
+   ],
+   "summary": "Curavia Pharma shares declined -6.7% on March 12, 2026. The move was primarily driven by the health sector, which accounted for 80.8% of the decline. This sector-wide weakness follows the government's announcement of drug price caps on the 50 most reimbursed drugs, which contributed to a sector index return of -5.1%.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1829,
+   "output_tokens": 158,
+   "cost_usd": 0.00069425,
+   "latency_ms": 4673.3,
+   "cached": false
+  }
+ },
+ "f4fd577600c8874191e3acf3": {
+  "parsed": {
+   "primary_cause": "sector",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "S1",
+    "S3"
+   ],
+   "summary": "Curavia Pharma shares declined -6.7% today. The move was primarily driven by the health sector, which accounted for 80.8% of the total return. This sector-wide weakness follows the government announcement of drug price caps on the 50 most reimbursed drugs, as noted in evidence S3.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1867,
+   "output_tokens": 140,
+   "cost_usd": 0.00067675,
+   "latency_ms": 4903.4,
+   "cached": false
+  }
+ },
+ "a9123bd4a32283a6b849bb99": {
+  "parsed": {
+   "primary_cause": "sector",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "S1",
+    "S3"
+   ],
+   "summary": "Maison Verde shares declined -5.4% on March 26, 2026, primarily driven by a broad sell-off in the consumer sector. The sector index return was -4.5%, which accounted for 94.5% of the stock's move. This sector weakness followed news that monthly retail sales fell 2.1% against expectations of a 0.3% increase.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1847,
+   "output_tokens": 162,
+   "cost_usd": 0.00070475,
+   "latency_ms": 5344.6,
+   "cached": false
+  }
+ },
+ "2776e3548906147d9b220286": {
+  "parsed": {
+   "primary_cause": "sector",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "S1",
+    "S3"
+   ],
+   "summary": "Maison Verde shares declined -5.4% on March 26, 2026, primarily driven by a broad sell-off in the consumer sector. The sector index return was -4.5%, which accounted for 94.5% of the stock's move. This sector weakness followed a report that monthly retail sales fell 2.1% against expectations of a 0.3% increase.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1885,
+   "output_tokens": 163,
+   "cost_usd": 0.00071575,
+   "latency_ms": 7779.6,
+   "cached": false
+  }
+ },
+ "94445c907e41f872e282f3ff": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "medium",
+   "cited_evidence": [
+    "I2",
+    "M1"
+   ],
+   "summary": "QBIT shares rose 11.5% today, driven primarily by company-specific news. The board confirmed the company is in exclusive talks regarding a potential all-cash acquisition, which accounts for 98.7% of the move. Market and sector factors had negligible impacts on the daily performance.",
+   "uncertainty": "The sector_news tool returned an InterfaceError, preventing a comprehensive check for broader sector-level news that might have influenced the stock."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 2072,
+   "output_tokens": 156,
+   "cost_usd": 0.000752,
+   "latency_ms": 1739.1,
+   "cached": false
+  }
+ },
+ "0666acd8aafa1df36b7992c8": {
+  "parsed": {
+   "primary_cause": "market",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "Caldera Financial shares declined -8.1% on June 18, 2026, primarily driven by broad market weakness. The market factor accounted for 77.9% of the move, following a surprise 75bp interest rate hike by the central bank. The stock's performance was consistent with the wider market, which saw all 20 tracked stocks move in the same direction.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1873,
+   "output_tokens": 160,
+   "cost_usd": 0.00070825,
+   "latency_ms": 4891.7,
+   "cached": false
+  }
+ },
+ "b307095a1c89aa4fc72c305e": {
+  "parsed": {
+   "primary_cause": "market",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "Caldera Financial shares declined -8.1% on June 18, primarily driven by a broad market sell-off. The market factor accounted for 77.9% of the move, consistent with a -5.1% decline in the market index. This negative sentiment was triggered by a surprise 75bp interest rate hike from the central bank, which exceeded the 25bp expectation.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1907,
+   "output_tokens": 160,
+   "cost_usd": 0.00071675,
+   "latency_ms": 6412.4,
+   "cached": false
+  }
+ },
+ "d5e76a28fcb92085af9ef259": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "M1",
+    "I1"
+   ],
+   "summary": "LUMX shares rose 8.8% on 2026-06-25. While the quantitative decomposition attributes 106.6% of this move to an abnormal return, there is no material issuer-specific news to explain the price action. The news item I1 regarding a charity gala is neutral and does not impact the financial outlook.",
+   "uncertainty": "The primary driver of the 8.8% move remains unidentified as no significant company-specific news or sector-wide catalysts were found to justify the abnormal return."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1858,
+   "output_tokens": 177,
+   "cost_usd": 0.00073,
+   "latency_ms": 4162.4,
+   "cached": false
+  }
+ },
+ "8dfd1cd6cd9429d34d9191af": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "I1",
+    "M1"
+   ],
+   "summary": "Maison Verde shares declined by -8.1% today, significantly underperforming the broader market. The move was primarily driven by company-specific news regarding a EUR 450.0m fine imposed by the competition authority for market abuse. This issuer-specific factor accounted for 91.9% of the total return, while market and sector factors had negligible impacts.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1870,
+   "output_tokens": 146,
+   "cost_usd": 0.0006865,
+   "latency_ms": 6691.8,
+   "cached": false
+  }
+ },
+ "f70aa4c8ad9de5908ea71f0c": {
+  "parsed": {
+   "primary_cause": "sector",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "S1",
+    "S3"
+   ],
+   "summary": "Nimbra Software declined -5.9% today, primarily driven by a broad sell-off in the technology sector. The sector index return of -6.2% accounts for 102.9% of the stock's move. This weakness follows news of new export restrictions on advanced chips, which require licenses for most high-end semiconductor shipments.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1821,
+   "output_tokens": 148,
+   "cost_usd": 0.00067725,
+   "latency_ms": 6312.9,
+   "cached": false
+  }
+ },
+ "c512a45ddc01ceaf7736f397": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "M1",
+    "I1"
+   ],
+   "summary": "QBIT shares declined -10.4% on 2025-09-18, a move that cannot be attributed to market or sector factors. While the abnormal return accounts for 112.0% of the move, there is no relevant issuer news within the trading window to explain the decline. Previous news regarding an 18.0% EPS miss was published on 2025-09-10 and is considered already priced.",
+   "uncertainty": "The primary driver of the -11.6% abnormal return remains unidentified as no company-specific news was released on the day of the move."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1894,
+   "output_tokens": 197,
+   "cost_usd": 0.000769,
+   "latency_ms": 4207.1,
+   "cached": false
+  }
+ },
+ "c6e92a0cb410081c15d73e7e": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "I1",
+    "M1"
+   ],
+   "summary": "Vantor Power shares rose 10.9% today, significantly outperforming the broader market. The move was primarily driven by company-specific news, with the board confirming exclusive talks regarding a potential all-cash acquisition. This issuer-specific factor accounted for 90.1% of the total price movement.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1848,
+   "output_tokens": 134,
+   "cost_usd": 0.000663,
+   "latency_ms": 4758.1,
+   "cached": false
+  }
+ },
+ "48ee9b9933e7b63e5dd023e1": {
+  "parsed": {
+   "primary_cause": "market",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "Caldera Financial (CLDF) rose 8.7% on October 2, 2025, driven primarily by a broad market rally. The market factor accounted for 78.3% of the move, supported by a 4.5% gain in the market index. This positive sentiment followed news that inflation cooled more than expected, fueling expectations for rate cuts. The stock's abnormal return of 2.6% was not linked to any specific issuer news.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1813,
+   "output_tokens": 175,
+   "cost_usd": 0.00071575,
+   "latency_ms": 5665.2,
+   "cached": false
+  }
+ },
+ "02d3b53c4fcae13f326d51d6": {
+  "parsed": {
+   "primary_cause": "market",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "Caldera Financial rose 8.7% today, primarily driven by a broad market rally. The market index return of 4.5% accounts for 78.3% of the stock's move. This positive sentiment follows news that inflation cooled more than expected, which boosted expectations for rate cuts.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1850,
+   "output_tokens": 138,
+   "cost_usd": 0.0006695,
+   "latency_ms": 5035.0,
+   "cached": false
+  }
+ },
+ "b4bfc09510acfffa51f4756c": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "sector",
+   "confidence": "medium",
+   "cited_evidence": [
+    "M1",
+    "S2",
+    "S3",
+    "S9"
+   ],
+   "summary": "Lumexa Semiconductors declined -5.2% on October 16, 2025. The move was primarily driven by company-specific factors, which accounted for 99.3% of the return. A secondary contribution came from the broader semiconductor sector, which fell as peers averaged a -4.2% return following news of new export restrictions on advanced chips. The PnL impact for the position was -23066.0.",
+   "uncertainty": "The sector_index tool failed due to a feed timeout, requiring reliance on peer returns to assess sector-wide impact."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1878,
+   "output_tokens": 198,
+   "cost_usd": 0.0007665,
+   "latency_ms": 4564.3,
+   "cached": false
+  }
+ },
+ "f8ca4df03b93997d63a4ac65": {
+  "parsed": {
+   "primary_cause": "sector",
+   "secondary_cause": "none",
+   "confidence": "medium",
+   "cited_evidence": [
+    "M1",
+    "S2",
+    "S3",
+    "S9"
+   ],
+   "summary": "Lumexa Semiconductors declined -5.2% on the day. The move was primarily driven by sector-wide weakness, as evidenced by a peer mean return of -4.2% and news regarding new export restrictions on advanced chips. While the abnormal return component was -5.2%, no specific issuer news was identified to explain this idiosyncratic portion of the move.",
+   "uncertainty": "The sector_index source failed due to a feed timeout, requiring reliance on peer returns for sector attribution."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1949,
+   "output_tokens": 173,
+   "cost_usd": 0.00074675,
+   "latency_ms": 6481.7,
+   "cached": false
+  }
+ },
+ "cc59b0256232ba5158bff56d": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "I1",
+    "M1"
+   ],
+   "summary": "Arden Bank shares declined by -8.5% today, driven primarily by company-specific news. The bank reported quarterly earnings that missed consensus estimates by 18.0%, citing weaker margins as a key factor. This negative catalyst accounts for 100.6% of the stock's move, with a z-score of -9.5.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1859,
+   "output_tokens": 144,
+   "cost_usd": 0.00068075,
+   "latency_ms": 2943.5,
+   "cached": false
+  }
+ },
+ "906a48af0164cd98a990a771": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "M1",
+    "I9"
+   ],
+   "summary": "Curavia Pharma shares rose 7.3% today, significantly outperforming the broader market and the health sector. The move was driven by an abnormal return of 8.7%, which accounts for 119.7% of the total price action. While the quantitative data confirms a strong company-specific move, the underlying news catalyst remains unconfirmed due to a service outage.",
+   "uncertainty": "The issuer_news, macro_news, and sector_news sources returned HTTP 503 errors, preventing verification of the specific news catalyst driving the abnormal return."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1980,
+   "output_tokens": 179,
+   "cost_usd": 0.0007635,
+   "latency_ms": 7318.7,
+   "cached": false
+  }
+ },
+ "625d91455b8c6a6721b2b516": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "M1",
+    "I9"
+   ],
+   "summary": "Curavia Pharma shares rose 7.3% today, significantly outperforming the broader market and the health sector. While the quantitative decomposition indicates that 119.7% of the move is attributed to an abnormal return, we cannot confirm an issuer-specific catalyst. News services are currently unavailable, preventing verification of any company-specific developments.",
+   "uncertainty": "The issuer news feed (I9), macro news feed (M91), and sector news feed (S8) are all returning HTTP 503 errors, making it impossible to confirm the driver of the abnormal return."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 2031,
+   "output_tokens": 176,
+   "cost_usd": 0.00077175,
+   "latency_ms": 3398.4,
+   "cached": false
+  }
+ },
+ "cfca9c526cbcb9a6b127ff4a": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "M1",
+    "I1",
+    "I2"
+   ],
+   "summary": "Curavia Pharma shares rose 7.8% today, significantly outperforming both the market and the health sector. Quantitative decomposition shows that 113.3% of the move is attributed to an abnormal return, which is statistically significant with a z-score of 7.6. Despite this strong idiosyncratic signal, there is no material issuer-specific news to explain the move, as the available announcements regarding quarterly results are routine and lack impact.",
+   "uncertainty": "The primary driver of the 8.9% abnormal return remains unidentified as no material news or sector-specific catalysts were found to justify the price action."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1978,
+   "output_tokens": 196,
+   "cost_usd": 0.0007885,
+   "latency_ms": 7886.6,
+   "cached": false
+  }
+ },
+ "5279988e6422894d8bb83db8": {
+  "parsed": {
+   "primary_cause": "market",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "Maison Verde declined -7.0% today, primarily driven by a broad market sell-off that accounted for 79.2% of the move. The market index fell -4.6% following a surprise 75bp interest rate hike by the central bank, which exceeded the 25bp expectation. The stock's performance was largely consistent with its beta to the market, with no significant issuer-specific news contributing to the decline.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1874,
+   "output_tokens": 168,
+   "cost_usd": 0.0007205,
+   "latency_ms": 1876.4,
+   "cached": false
+  }
+ },
+ "c7acb748e98ed4770efda58d": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "market",
+   "confidence": "high",
+   "cited_evidence": [
+    "I1",
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "GENO declined -14.5% today, primarily driven by company-specific news regarding a downward revision in full-year revenue growth guidance to 1.0-2.0% from 6.0-8.0%. This issuer-specific factor accounted for 76.0% of the move. A broader market decline of -3.4% also contributed to the performance, following a surprise 75bp central bank rate hike.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 2062,
+   "output_tokens": 175,
+   "cost_usd": 0.000778,
+   "latency_ms": 4653.2,
+   "cached": false
+  }
+ },
+ "d0a82a2c9932b03326cd5d2f": {
+  "parsed": {
+   "primary_cause": "market",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "Caldera Financial (CLDF) declined -8.0% on January 29, 2026, primarily driven by a broad market sell-off. The market factor accounted for 82.5% of the move, consistent with a market index return of -4.6%. This decline was triggered by a global PMI collapse that revived recession fears, as noted in macro news. The stock's abnormal return of -1.4% was not statistically significant.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1816,
+   "output_tokens": 174,
+   "cost_usd": 0.000715,
+   "latency_ms": 12258.0,
+   "cached": false
+  }
+ },
+ "bce6d34055abf8b5f586cd0d": {
+  "parsed": {
+   "primary_cause": "market",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "Caldera Financial declined -8.0% today, primarily driven by a broad market sell-off that accounted for 82.5% of the move. The market index fell -4.6%, reflecting widespread recession fears following a global PMI collapse. The stock's abnormal return of -1.4% was not statistically significant, and no company-specific news was identified to explain the residual move.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1854,
+   "output_tokens": 158,
+   "cost_usd": 0.0007005,
+   "latency_ms": 3579.8,
+   "cached": false
+  }
+ },
+ "10399ec3e14b6ff74a825c13": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "I1"
+   ],
+   "summary": "Vantor Power shares declined -8.7% on 2026-02-05. Quantitative decomposition indicates that the move was primarily driven by an abnormal return of -8.0%, which accounts for 92.9% of the total price action. While I1 references a previous earnings miss, that news was published on 2026-01-28 and is considered already priced in. No current issuer-specific news was identified to explain the significant abnormal return.",
+   "uncertainty": "The primary driver of the -8.0% abnormal return remains unidentified as no relevant news was found within the trading window."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1894,
+   "output_tokens": 198,
+   "cost_usd": 0.0007705,
+   "latency_ms": 2746.0,
+   "cached": false
+  }
+ },
+ "488bf19b4cb7322d4d40c8fa": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "I1",
+    "M1"
+   ],
+   "summary": "Nimbra Software shares rose 6.8% on February 12, 2026, significantly outperforming the broader market and the TECH sector. The move was primarily driven by company-specific news regarding a major multi-year contract win, which represents a significant revenue increase. Quantitative attribution confirms that the abnormal return accounted for 117.7% of the total move, with a high z-score of 10.1.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1845,
+   "output_tokens": 162,
+   "cost_usd": 0.00070425,
+   "latency_ms": 6090.1,
+   "cached": false
+  }
+ },
+ "a05a83ddd10b03cd9388581f": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "I1",
+    "M1"
+   ],
+   "summary": "Nimbra Software shares rose 6.8% following the announcement of a major multi-year contract win. This positive news is the primary driver of the move, with an abnormal return of 8.0% contributing 117.7% to the total performance. Market and sector factors were slightly negative, providing a minor drag of -0.2% and -0.9% respectively.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1883,
+   "output_tokens": 151,
+   "cost_usd": 0.00069725,
+   "latency_ms": 3530.8,
+   "cached": false
+  }
+ },
+ "a6b6a6a5bfd8c4c57568f0cc": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "I1",
+    "M1"
+   ],
+   "summary": "Caldera Financial shares declined -8.2% today, significantly underperforming the broader market and sector. The move was primarily driven by company-specific news regarding a flagship product recall, which is expected to impact 15.0% of annual sales. Quantitative decomposition confirms an abnormal return of -11.2%, which accounts for 136.7% of the total price move.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1862,
+   "output_tokens": 150,
+   "cost_usd": 0.0006905,
+   "latency_ms": 5949.0,
+   "cached": false
+  }
+ },
+ "08b937fd65c0dca1cd5c1f3a": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "M1",
+    "I1"
+   ],
+   "summary": "Quobit Systems experienced a significant decline of -12.2% on March 5, 2026. Quantitative decomposition indicates that 90.1% of this move is attributed to an abnormal return, which lacks a clear catalyst. While the company announced the opening of a training centre, this event is considered immaterial and does not explain the magnitude of the price drop.",
+   "uncertainty": "The primary driver of the -11.0% abnormal return remains unidentified as no material issuer-specific news was found to justify the move."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1863,
+   "output_tokens": 175,
+   "cost_usd": 0.00072825,
+   "latency_ms": 6606.8,
+   "cached": false
+  }
+ },
+ "cd7cf5ef994b11d71f8a6bb3": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "M1",
+    "I1"
+   ],
+   "summary": "Quobit Systems experienced a significant decline of -12.2% on the day. Quantitative decomposition indicates that the move was primarily driven by an abnormal return of -11.0%, which accounts for 90.1% of the total price change. While I1 reports a CEO event regarding a new training centre, this news is neutral and lacks the materiality to explain the magnitude of the move.",
+   "uncertainty": "The primary driver of the -11.0% abnormal return remains unidentified as no material issuer-specific news was found to justify the sell-off."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1900,
+   "output_tokens": 181,
+   "cost_usd": 0.0007465,
+   "latency_ms": 4106.0,
+   "cached": false
+  }
+ },
+ "3dde50c286df5f2eeb89596e": {
+  "parsed": {
+   "primary_cause": "sector",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "S1",
+    "S3"
+   ],
+   "summary": "Curavia Pharma declined -6.7% on March 12, 2026, driven primarily by a broad sell-off in the health sector. The sector index returned -5.1%, contributing 80.8% of the stock's total move. This sector weakness follows the government's announcement of drug price caps on the 50 most reimbursed drugs. The stock's abnormal return of -2.1% was not statistically significant.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1829,
+   "output_tokens": 172,
+   "cost_usd": 0.00071525,
+   "latency_ms": 3647.1,
+   "cached": false
+  }
+ },
+ "1abd9ac00494fc2b2c5bfbae": {
+  "parsed": {
+   "primary_cause": "sector",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "S1",
+    "S3"
+   ],
+   "summary": "Curavia Pharma declined by -6.7% today, driven primarily by a broad sell-off in the health sector. The sector index return was -5.1%, which accounts for 80.8% of the stock's move. This sector-wide weakness follows the government announcement regarding price caps on 50 of the most reimbursed drugs.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1867,
+   "output_tokens": 148,
+   "cost_usd": 0.00068875,
+   "latency_ms": 9289.5,
+   "cached": false
+  }
+ },
+ "7a14efcb61f783592dd54154": {
+  "parsed": {
+   "primary_cause": "sector",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "S1",
+    "S3"
+   ],
+   "summary": "Maison Verde (MAIS) declined -5.4% on March 26, 2026, driven primarily by a broad downturn in the consumer sector. The sector index return was -4.5%, which accounted for 94.5% of the stock's move. This sector weakness followed news that monthly retail sales fell 2.1% against expectations of a 0.3% increase. The stock's abnormal return was not a significant driver of the daily performance.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1847,
+   "output_tokens": 179,
+   "cost_usd": 0.00073025,
+   "latency_ms": 5362.7,
+   "cached": false
+  }
+ },
+ "2e4de592326ddfd34ac69bff": {
+  "parsed": {
+   "primary_cause": "sector",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "S1",
+    "S3"
+   ],
+   "summary": "Maison Verde declined -5.4% today, driven primarily by a broad sell-off in the consumer sector. The sector index return was -4.5%, which accounts for 94.5% of the stock's move. This sector weakness follows news that monthly retail sales fell 2.1% against expectations of a 0.3% increase.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1885,
+   "output_tokens": 151,
+   "cost_usd": 0.00069775,
+   "latency_ms": 3783.2,
+   "cached": false
+  }
+ },
+ "d4f8520c575129619864bbee": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "I1",
+    "M1"
+   ],
+   "summary": "Caldera Financial shares declined -11.1% on April 16, 2026. While the quantitative decomposition attributes 82.1% of the move to an abnormal return, there is no material issuer-specific news to explain this volatility. The announcement of the quarterly results date (I1) is routine and neutral, leaving the primary driver of the -9.1% abnormal return unidentified.",
+   "uncertainty": "The primary driver of the -9.1% abnormal return remains unknown as no material news was identified."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1836,
+   "output_tokens": 175,
+   "cost_usd": 0.0007215,
+   "latency_ms": 2315.2,
+   "cached": false
+  }
+ },
+ "ea028a9e687f0cba84c18eb6": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "I1",
+    "M1"
+   ],
+   "summary": "Caldera Financial shares declined -11.1% on the day. While the quantitative decomposition attributes 82.1% of the move to an abnormal return, there is no material issuer-specific news to explain this drop. The only available news item, I1, refers to a routine earnings date announcement, which is insufficient to drive such a significant move.",
+   "uncertainty": "The primary driver of the -9.1% abnormal return remains unidentified as no material news was found to justify the move."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1868,
+   "output_tokens": 167,
+   "cost_usd": 0.0007175,
+   "latency_ms": 8378.5,
+   "cached": false
+  }
+ },
+ "6c950fbe351e5fefc7ecacd7": {
+  "parsed": {
+   "primary_cause": "sector",
+   "secondary_cause": "market",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "S1",
+    "S3"
+   ],
+   "summary": "Genora Bio declined -9.9% on April 23, 2026, primarily driven by a broad sell-off in the healthcare sector. The sector index return of -7.4% accounted for 73.6% of the stock's move, largely influenced by government announcements regarding drug price caps on 50.0 drugs. The broader market also contributed to the decline, with a market return of -2.0% explaining 19.4% of the move.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1825,
+   "output_tokens": 187,
+   "cost_usd": 0.00073675,
+   "latency_ms": 4765.4,
+   "cached": false
+  }
+ },
+ "a89b8cd369e0c5348da8b360": {
+  "parsed": {
+   "primary_cause": "sector",
+   "secondary_cause": "market",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "S1",
+    "S3"
+   ],
+   "summary": "Genora Bio declined -9.9% today, primarily driven by a -7.4% drop in the HEALTH sector index. This sector-wide weakness follows news that the government will cap prices on 50.0 of the most reimbursed drugs. The market also contributed to the move, with the broader index falling -2.0%.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1863,
+   "output_tokens": 152,
+   "cost_usd": 0.00069375,
+   "latency_ms": 2178.7,
+   "cached": false
+  }
+ },
+ "9bb437c6e278cefe1ff16951": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "I1",
+    "M1"
+   ],
+   "summary": "Quobit Systems shares declined -8.2% today, significantly underperforming the broader market and tech sector. The move was driven by company-specific news regarding the CEO's resignation and the initiation of an independent accounting review into revenue recognition. Quantitative attribution confirms that the abnormal return accounts for 106.7% of the total price move.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1851,
+   "output_tokens": 140,
+   "cost_usd": 0.00067275,
+   "latency_ms": 9469.7,
+   "cached": false
+  }
+ },
+ "6ea8da360dcda2ea9c2cd755": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "I2",
+    "M1"
+   ],
+   "summary": "QBIT shares rose 11.5% today, driven primarily by company-specific news. The board confirmed the company is in exclusive talks regarding a potential all-cash acquisition, which accounts for 98.7% of the move. Market and sector factors had negligible impacts on the stock's performance.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1990,
+   "output_tokens": 133,
+   "cost_usd": 0.000697,
+   "latency_ms": 3918.8,
+   "cached": false
+  }
+ },
+ "28489b28396ed6957e620293": {
+  "parsed": {
+   "primary_cause": "market",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "Caldera Financial declined -8.1% on June 18, 2026, primarily driven by a broad market sell-off. The market factor accounted for 77.9% of the move, consistent with a -5.1% decline in the market index. This market-wide downturn followed a surprise 75bp interest rate hike by the central bank, which triggered negative sentiment across all 20 stocks in the index.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1873,
+   "output_tokens": 169,
+   "cost_usd": 0.00072175,
+   "latency_ms": 4075.6,
+   "cached": false
+  }
+ },
+ "4f5485b70ef4fc14dccb4c21": {
+  "parsed": {
+   "primary_cause": "market",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "Caldera Financial declined -8.1% on June 18, driven primarily by a broad market sell-off. The market factor accounted for 77.9% of the move, consistent with a -5.1% decline in the market index. This market-wide pressure followed a surprise 75bp interest rate hike by the central bank, which triggered negative sentiment across all 20 stocks in the index.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1907,
+   "output_tokens": 163,
+   "cost_usd": 0.00072125,
+   "latency_ms": 5088.3,
+   "cached": false
+  }
+ },
+ "939f6de1266d67ef348bd16d": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "M1",
+    "I1"
+   ],
+   "summary": "LUMX shares rose 8.8% on 2026-06-25, significantly outperforming the broader market and sector. Quantitative decomposition shows an abnormal return of 9.4%, which accounts for 106.6% of the total move. While issuer news was identified in I1, it pertains to a charitable gala and is considered neutral, failing to explain the positive price action. Consequently, the primary driver of this move remains unexplained.",
+   "uncertainty": "No material news or corporate filings were found to justify the 9.4% abnormal return."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1858,
+   "output_tokens": 186,
+   "cost_usd": 0.0007435,
+   "latency_ms": 3724.5,
+   "cached": false
+  }
+ },
+ "c50ce78db8c55f9096bafccc": {
+  "parsed": {
+   "primary_cause": "sector",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "S1",
+    "S3"
+   ],
+   "summary": "Lumexa Semiconductors declined -5.8% on 2025-09-04, primarily driven by a broad sell-off in the technology sector. The sector index return of -6.2% accounts for 119.4% of the stock's move. This weakness follows news of new export restrictions on advanced chips, which will require licenses for most high-end semiconductor shipments.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1839,
+   "output_tokens": 160,
+   "cost_usd": 0.00069975,
+   "latency_ms": 8391.7,
+   "cached": false
+  }
+ },
+ "283cadaa0fecaee56c907578": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N29",
+     "relevant": true,
+     "direction": "positive",
+     "materiality": "high",
+     "reason": "A 25% takeover premium is a highly material event that directly explains the positive stock move."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 222,
+   "output_tokens": 80,
+   "cost_usd": 0.0001755,
+   "latency_ms": 3730.3,
+   "cached": false
+  }
+ },
+ "e94e9a34cf3d8c03fdd0c779": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "I1",
+    "M1"
+   ],
+   "summary": "Maison Verde shares rose 12.7% on 2025-09-11, driven primarily by a takeover offer. Evidence I1 confirms the company received an all-cash acquisition proposal at a 25.0% premium. Quantitative attribution in M1 indicates that 85.8% of the move is attributable to this abnormal, issuer-specific event.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1902,
+   "output_tokens": 150,
+   "cost_usd": 0.0007005,
+   "latency_ms": 4776.8,
+   "cached": false
+  }
+ },
+ "12422161bc31a4ef1f7dc0c7": {
+  "parsed": {
+   "primary_cause": "market",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "Nimbra Software (NIMB) rose 6.1% on 2025-10-02, primarily driven by a broad market rally. The market factor accounted for 79.1% of the move, supported by a 4.5% gain in the market index. This positive sentiment followed news that inflation cooled more than expected, fueling expectations for rate cuts. No significant company-specific news was identified to explain the remaining abnormal return.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1836,
+   "output_tokens": 172,
+   "cost_usd": 0.000717,
+   "latency_ms": 7444.0,
+   "cached": false
+  }
+ },
+ "bbe4236e000bce7a8b2447a7": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N40",
+     "relevant": true,
+     "direction": "negative",
+     "materiality": "high",
+     "reason": "An auditor declining to sign off on annual accounts due to valuation concerns is a major red flag that directly impacts investor confidence and stock valuation."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 216,
+   "output_tokens": 87,
+   "cost_usd": 0.0001845,
+   "latency_ms": 2966.0,
+   "cached": false
+  }
+ },
+ "f6235895dd54e8b96bf361db": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "I1",
+    "M1",
+    "Q1"
+   ],
+   "summary": "Brisk Foods shares declined -9.9% on 2025-10-09, closing at 57.9 compared to the previous close of 64.2. The move was driven by issuer-specific news regarding an auditor declining to sign off on the company's annual accounts due to valuation concerns on receivables. Quantitative decomposition confirms that the abnormal return accounted for 99.5% of the total price move.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1883,
+   "output_tokens": 168,
+   "cost_usd": 0.00072275,
+   "latency_ms": 6698.6,
+   "cached": false
+  }
+ },
+ "2512d1e055cb29fadcb7a84c": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N49",
+     "relevant": false,
+     "direction": "negative",
+     "materiality": "high",
+     "reason": "The news was published on 2025-11-19, which is outside the trading window for 2025-11-27, meaning it was already priced in."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 215,
+   "output_tokens": 79,
+   "cost_usd": 0.00017225,
+   "latency_ms": 2988.4,
+   "cached": false
+  }
+ },
+ "0952dac7a3e48eda9368bcf9": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "sector",
+   "confidence": "low",
+   "cited_evidence": [
+    "M1",
+    "S1",
+    "I1"
+   ],
+   "summary": "Medivane Devices experienced a significant decline of -13.4% on 2025-11-27. While the HEALTH sector contributed to the move with a -2.2% return, the majority of the decline is attributed to an abnormal return of -10.8%. No relevant issuer-specific news was identified within the trading window, as the previous earnings report from 2025-11-19 was already priced in.",
+   "uncertainty": "The primary driver of the -10.8% abnormal return remains unidentified as there is no current issuer-specific news to explain the move."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1906,
+   "output_tokens": 201,
+   "cost_usd": 0.000778,
+   "latency_ms": 6146.8,
+   "cached": false
+  }
+ },
+ "28f90c1653f241c9c45f700a": {
+  "parsed": {
+   "primary_cause": "market",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "Borealis Petroleum (BORP) declined -6.8% on 2025-12-25, primarily driven by a broad market sell-off. The market factor accounted for 94.4% of the move, consistent with a -4.6% decline in the market index. This market-wide downturn followed a surprise 75bp central bank rate hike, which exceeded the 25bp expectation and triggered negative sentiment across equities.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1892,
+   "output_tokens": 173,
+   "cost_usd": 0.0007325,
+   "latency_ms": 6045.1,
+   "cached": false
+  }
+ },
+ "c01ecb4729b7c44d46cec895": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N71",
+     "relevant": false,
+     "direction": "neutral",
+     "materiality": "low",
+     "reason": "Routine corporate appointment is considered low materiality and does not explain the stock move."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 208,
+   "output_tokens": 75,
+   "cost_usd": 0.0001645,
+   "latency_ms": 5168.2,
+   "cached": false
+  }
+ },
+ "2b29e4a8062a84cc719248c7": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "M1",
+    "I1"
+   ],
+   "summary": "Arden Bank shares declined by -9.2% on 2026-01-01. The move was driven by an abnormal return of -9.5%, which accounts for 103.1% of the total price change. While a corporate appointment was announced in I1, it is considered low materiality and does not explain the magnitude of the decline.",
+   "uncertainty": "The primary driver of the -9.5% abnormal return remains unidentified as no material issuer-specific news was found to justify the move."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1862,
+   "output_tokens": 175,
+   "cost_usd": 0.000728,
+   "latency_ms": 4424.3,
+   "cached": false
+  }
+ },
+ "6a3a28a8d08fa09b0770d836": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N71",
+     "relevant": false,
+     "direction": "neutral",
+     "materiality": "low",
+     "reason": "The news was published outside the trading window and is a routine corporate appointment."
+    },
+    {
+     "news_id": "N73",
+     "relevant": true,
+     "direction": "negative",
+     "materiality": "high",
+     "reason": "A significant downward revision to revenue growth guidance is a major negative catalyst that explains the stock price decline."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 275,
+   "output_tokens": 143,
+   "cost_usd": 0.00028325,
+   "latency_ms": 6194.0,
+   "cached": false
+  }
+ },
+ "8ba30d562ed96c2cb6ed04bd": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "I2",
+    "M1"
+   ],
+   "summary": "Arden Bank shares declined by -6.6% on 2026-01-08, driven primarily by company-specific news. The issuer announced a significant downward revision to full-year revenue growth guidance, now expecting 1.0% to -2.0% growth compared to the previous 6.0% to -8.0% range. This negative catalyst resulted in an abnormal return of -7.6%, which accounts for 114.1% of the total move.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 2044,
+   "output_tokens": 176,
+   "cost_usd": 0.000775,
+   "latency_ms": 2392.9,
+   "cached": false
+  }
+ },
+ "fde24e5d144aeb3597b6eedd": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "I9",
+    "M1",
+    "M91",
+    "S8"
+   ],
+   "summary": "Caldera Financial (CLDF) experienced a significant decline of -9.4% on 2026-01-15. Quantitative attribution indicates that the move was almost entirely driven by an abnormal return of -9.4%, which corresponds to a z-score of -7.9. We are unable to confirm the specific issuer-level news catalyst due to persistent data source errors across our news feeds.",
+   "uncertainty": "The issuer_news, macro_news, and sector_news sources returned HTTP 503 errors, preventing identification of the specific company-level event driving the abnormal return."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1997,
+   "output_tokens": 203,
+   "cost_usd": 0.00080375,
+   "latency_ms": 5171.1,
+   "cached": false
+  }
+ },
+ "30abf19b01d144e9c2676391": {
+  "parsed": {
+   "primary_cause": "market",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "LUMX declined by -6.0% on 2026-01-29, primarily driven by a broad market sell-off which accounted for 79.1% of the move. The market index fell by -4.6%, reflecting widespread recession fears following a global PMI collapse. The stock's abnormal return of -1.3% was not statistically significant, and sector performance did not contribute to the decline.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1832,
+   "output_tokens": 167,
+   "cost_usd": 0.0007085,
+   "latency_ms": 31950.0,
+   "cached": false
+  }
+ },
+ "18db9115f542f39fc7c03f2b": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N92",
+     "relevant": true,
+     "direction": "positive",
+     "materiality": "high",
+     "reason": "The earnings beat and raised guidance are significant positive catalysts that directly explain the stock's upward move."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 215,
+   "output_tokens": 80,
+   "cost_usd": 0.00017375,
+   "latency_ms": 1909.1,
+   "cached": false
+  }
+ },
+ "39d0824cfa059bbd77688f24": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "I1",
+    "M1"
+   ],
+   "summary": "Brisk Foods shares rose 10.9% on 2026-02-19, driven primarily by company-specific news. The issuer reported an earnings beat where EPS exceeded consensus by 14.0% and raised future guidance. This positive catalyst resulted in an abnormal return of 11.6%, which accounts for the vast majority of the stock's move.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1882,
+   "output_tokens": 151,
+   "cost_usd": 0.000697,
+   "latency_ms": 7432.6,
+   "cached": false
+  }
+ },
+ "76ac2c1a0de7300bf204979d": {
+  "parsed": {
+   "primary_cause": "sector",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "S1",
+    "S3"
+   ],
+   "summary": "Genora Bio declined -5.3% on 2026-03-12, driven primarily by a significant downturn in the HEALTH sector. The sector index return of -5.1% accounts for 138.1% of the stock's move. This sector-wide weakness follows the government's announcement regarding price caps on the 50 most reimbursed drugs.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1844,
+   "output_tokens": 157,
+   "cost_usd": 0.0006965,
+   "latency_ms": 1559.5,
+   "cached": false
+  }
+ },
+ "1c8162e00e27c984f4b52883": {
+  "parsed": {
+   "primary_cause": "sector",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "S1",
+    "S3"
+   ],
+   "summary": "Brisk Foods declined -4.8% on 2026-03-26, driven primarily by a broad sell-off in the consumer sector. The sector index return was -4.5%, which accounts for 95.1% of the stock's move. This sector weakness follows news that monthly retail sales fell 2.1% against expectations of a 0.3% increase.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1862,
+   "output_tokens": 162,
+   "cost_usd": 0.0007085,
+   "latency_ms": 7408.0,
+   "cached": false
+  }
+ },
+ "6eddbd17680ec7d4d6138246": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N118",
+     "relevant": true,
+     "direction": "negative",
+     "materiality": "high",
+     "reason": "A EUR 450m fine for market abuse is a significant negative event that directly explains the stock's decline."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 216,
+   "output_tokens": 86,
+   "cost_usd": 0.000183,
+   "latency_ms": 3001.7,
+   "cached": false
+  }
+ },
+ "51c673b15e93ab9e9e327eff": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "I1",
+    "M1"
+   ],
+   "summary": "Meridian Credit shares declined by -6.6% on 2026-05-07. The move was primarily driven by company-specific news regarding a EUR 450.0m fine imposed by the competition authority for market abuse, which accounts for 119.4% of the total move. Market and sector factors were positive and did not contribute to the decline.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1888,
+   "output_tokens": 152,
+   "cost_usd": 0.0007,
+   "latency_ms": 7335.9,
+   "cached": false
+  }
+ },
+ "f315808ec0f159a38da2203d": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N126",
+     "relevant": true,
+     "direction": "negative",
+     "materiality": "high",
+     "reason": "An 18% earnings miss due to margin compression is a significant negative catalyst that directly explains the stock's decline."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 214,
+   "output_tokens": 86,
+   "cost_usd": 0.0001825,
+   "latency_ms": 4498.7,
+   "cached": false
+  }
+ },
+ "8b8b861922f1ea301de7c6e5": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "I1",
+    "M1"
+   ],
+   "summary": "Travelia Group shares declined by -9.9% on 2026-05-28. The move was primarily driven by company-specific news regarding a quarterly earnings miss, where EPS came in 18.0% below consensus due to margin compression. Quantitative decomposition confirms that the abnormal return accounts for 106.9% of the total move, with a z-score of -8.2.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1878,
+   "output_tokens": 158,
+   "cost_usd": 0.0007065,
+   "latency_ms": 3164.2,
+   "cached": false
+  }
+ },
+ "620b089154b486b1cf9e3c13": {
+  "parsed": {
+   "primary_cause": "sector",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "S1",
+    "S3"
+   ],
+   "summary": "Borealis Petroleum rose 8.0% on 2026-06-04, driven primarily by a strong performance in the energy sector. The sector index return of 6.6% accounted for 88.7% of the stock's move. This sector-wide rally was supported by news of an 8.0% rise in Brent oil prices following a major pipeline outage.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1844,
+   "output_tokens": 161,
+   "cost_usd": 0.0007025,
+   "latency_ms": 5033.3,
+   "cached": false
+  }
+ },
+ "ead730a3ebb43576c4382195": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N130",
+     "relevant": false,
+     "direction": "neutral",
+     "materiality": "low",
+     "reason": "Routine corporate social responsibility activity with no impact on financial performance or stock valuation."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 217,
+   "output_tokens": 76,
+   "cost_usd": 0.00016825,
+   "latency_ms": 4817.8,
+   "cached": false
+  }
+ },
+ "8e6cd45b6522ae041ec4f7d5": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "M1",
+    "I1"
+   ],
+   "summary": "Genora Bio shares declined by -5.6% on 2026-06-11, significantly underperforming the broader market which rose by 2.1%. The quantitative decomposition attributes the move primarily to an abnormal return of -8.3%, which accounts for 147.1% of the total price action. While issuer news was reviewed, the only available item (I1) describes a routine charity event and does not explain the negative price movement.",
+   "uncertainty": "The primary driver of the -8.3% abnormal return remains unidentified as there is no material issuer news or sector-specific catalyst to account for the decline."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1872,
+   "output_tokens": 199,
+   "cost_usd": 0.0007665,
+   "latency_ms": 5521.7,
+   "cached": false
+  }
+ },
+ "ddc8a96bfd47a7f7379f2168": {
+  "parsed": {
+   "primary_cause": "market",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "Borealis Petroleum declined -7.8% on 2026-06-18, primarily driven by a broad market sell-off. The market factor accounted for 81.7% of the move, following a surprise 75bp interest rate hike by the central bank. The market index fell -5.1% with 100% of stocks moving in the same direction.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1885,
+   "output_tokens": 161,
+   "cost_usd": 0.00071275,
+   "latency_ms": 5342.1,
+   "cached": false
+  }
+ },
+ "732fd5e740027d2d8489a08d": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N136",
+     "relevant": false,
+     "direction": "neutral",
+     "materiality": "low",
+     "reason": "The news regarding a mascot design award is a minor marketing event and lacks the financial materiality to drive a stock price move."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 212,
+   "output_tokens": 85,
+   "cost_usd": 0.0001805,
+   "latency_ms": 5120.0,
+   "cached": false
+  }
+ },
+ "1915d9dbf185578f6fb9d73b": {
+  "parsed": {
+   "primary_cause": "unexplained",
+   "secondary_cause": "none",
+   "confidence": "low",
+   "cited_evidence": [
+    "M1",
+    "I1"
+   ],
+   "summary": "Meridian Credit shares rose 5.4% on 2026-07-02, significantly outperforming the broader market which declined -2.0% and the banking sector which fell -2.8%. While the quantitative decomposition attributes 138.0% of the move to an abnormal return, there is no material issuer-specific news to explain this performance. The only available news item, I1, concerns a minor mascot design award and lacks the financial significance to justify the observed price action.",
+   "uncertainty": "The primary driver of the 7.5% abnormal return remains unidentified as no material news or corporate events were found to support the move."
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1862,
+   "output_tokens": 203,
+   "cost_usd": 0.00077,
+   "latency_ms": 5231.0,
+   "cached": false
+  }
+ },
+ "8cd794c11620510ada8fd131": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N141",
+     "relevant": true,
+     "direction": "negative",
+     "materiality": "high",
+     "reason": "The loss of a customer representing 20% of group revenue is a significant negative catalyst that directly explains the stock's decline."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 223,
+   "output_tokens": 88,
+   "cost_usd": 0.00018775,
+   "latency_ms": 3531.8,
+   "cached": false
+  }
+ },
+ "4d31de72681693463bea3e09": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "none",
+   "confidence": "high",
+   "cited_evidence": [
+    "I1",
+    "M1"
+   ],
+   "summary": "Maison Verde shares declined by -10.5% on 2026-07-16. The move was primarily driven by company-specific news regarding the loss of a major customer, which accounts for roughly a fifth of group revenue. This issuer-specific factor explains 103.6% of the total move, with an abnormal return of -10.9%.",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1887,
+   "output_tokens": 152,
+   "cost_usd": 0.00069975,
+   "latency_ms": 6431.1,
+   "cached": false
+  }
+ },
+ "bff9a50c27127a9079671537": {
+  "parsed": {
+   "items": [
+    {
+     "news_id": "N145",
+     "relevant": true,
+     "direction": "negative",
+     "materiality": "high",
+     "reason": "The 18% earnings miss and margin compression are significant negative catalysts that directly explain the stock's decline."
+    }
+   ]
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 214,
+   "output_tokens": 84,
+   "cost_usd": 0.0001795,
+   "latency_ms": 7499.2,
+   "cached": false
+  }
+ },
+ "554b7b2173e1cd2948205d61": {
+  "parsed": {
+   "primary_cause": "issuer",
+   "secondary_cause": "market",
+   "confidence": "high",
+   "cited_evidence": [
+    "I1",
+    "M1",
+    "M2",
+    "M3"
+   ],
+   "summary": "GENO declined -13.3% on 2026-07-23, primarily driven by company-specific news regarding an earnings miss. The issuer news (I1) reported an EPS 18.0% below consensus, which accounts for 83.2% of the move. A broader market decline of -3.5% (M2) also contributed to the negative performance, as evidenced by the sovereign downgrade (M3).",
+   "uncertainty": "none"
+  },
+  "usage": {
+   "calls": 1,
+   "input_tokens": 1982,
+   "output_tokens": 179,
+   "cost_usd": 0.000764,
+   "latency_ms": 2857.3,
+   "cached": false
+  }
+ }
+}
